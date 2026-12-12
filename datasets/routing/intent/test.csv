@@ -1,0 +1,342 @@
+text,label
+hi,chat
+hello there!,chat
+good morning :),chat
+"thanks, that helped a lot",chat
+ok cool,chat
+thank you so much!!,chat
+"hey, how are you?",chat
+bye for now,chat
+lol that's funny,chat
+"sorry, my mistake",chat
+"nice, appreciate it",chat
+yo,chat
+have a great weekend,chat
+you're awesome,chat
+hmm ok,chat
+"great, thanks for the quick reply",chat
+what do you think about remote work vs going to the office?,chat
+I had a really rough day at work and just want to vent for a minute,chat
+"do you prefer cats or dogs, and why?",chat
+"that answer wasn't quite what I meant, can we talk it through again?",chat
+tell me a bit about yourself and what you can help with,chat
+"I'm bored, let's chat about movies",chat
+what's your opinion on pineapple on pizza? be honest,chat
+I just finished a marathon and I'm so proud of myself!,chat
+can you keep me company while I wait for my flight?,chat
+"honestly I'm not sure AI will ever really understand jokes, what do you think?",chat
+"I've been feeling stuck in my career for a while - I like my team but the work is repetitive, I'm scared of leaving, and my partner thinks I should stay. Can we just talk it through and you tell me what you honestly think?",chat
+Let's have a long conversation about whether happiness comes more from achievements or from relationships - I'd like you to push back on my views as we go.,chat
+"My best friend and I had a falling out over something small that turned into something big, and I keep replaying it. I want to talk about it in detail and hear your perspective on who was in the wrong.",chat
+"I'm trying to decide how I feel about moving abroad: there's family, money, language, and the fact that I've never lived alone. Can you be a sounding board while I think out loud?",chat
+Can we debate whether social media has done more good than harm? You take the 'more good' side and really argue it.,chat
+WINNER!! You have been selected to receive a £1000 prize. Call 09061701461 now to claim,chat
+Congratulations! Your mobile number won a free iPhone. Reply YES to claim your reward,chat
+"URGENT: your bank account is suspended, verify now at http://secure-bank-login.co to avoid closure",chat
+FREE entry to win FA Cup final tickets! Text FA to 87121 to receive entry question (std txt rate),chat
+"Hot singles in your area want to meet you tonight, click here",chat
+You've won a $500 Walmart gift card!!! Claim within 24h: bit.ly/claim-now-500,chat
+"Earn $5000 a week from home with this one weird trick, ask me how!!!",qa
+What is the capital of Finland?,qa
+Who is the current president of France?,qa
+Which country has the largest population?,qa
+what language do they speak in brazil,qa
+Where is the Great Barrier Reef?,qa
+Why did the UK leave the European Union?,qa
+What are the main causes of the conflict in the South China Sea?,qa
+How does the United Nations Security Council veto work?,qa
+What happened at the COP28 climate summit and what did countries agree?,qa
+Compare how Germany and Japan rebuilt their economies after World War II and explain why their paths differed.,qa
+"Explain the long-term political consequences of the fall of the Berlin Wall for Eastern Europe, country by country.",qa
+Why have peace negotiations in the Middle East repeatedly failed since 1993? Walk through the key turning points.,qa
+Who won the 2022 World Cup?,qa
+How many players are on a basketball team on court?,qa
+When are the next Summer Olympics?,qa
+who holds the 100m world record,qa
+What team does Lionel Messi play for now?,qa
+Why is the offside rule in football so controversial?,qa
+How does the tie-break work in tennis?,qa
+What made the 2016 Leicester City title win such an upset?,qa
+How is a cricket match decided when it rains?,qa
+Compare the tactical styles of Guardiola's Barcelona and Klopp's Liverpool and explain why each worked.,qa
+"How has data analytics changed scouting and strategy in baseball, basketball and football over the last 20 years?",qa
+Explain how Formula 1 regulation changes since 2014 have shifted the balance of power between teams.,qa
+What does GDP stand for?,qa
+Who is the CEO of Microsoft?,qa
+What is the stock ticker for Apple?,qa
+what's a bear market,qa
+Which company owns Instagram?,qa
+Why do central banks raise interest rates to fight inflation?,qa
+What is the difference between a stock and a bond?,qa
+How did Tesla become profitable?,qa
+Why did Silicon Valley Bank collapse in 2023?,qa
+Explain how the 2008 financial crisis spread from US subprime mortgages to the global banking system.,qa
+"Compare the business models of Amazon, Walmart and Alibaba and explain where each one makes most of its profit.",qa
+"Why do some countries run persistent trade surpluses while others run deficits, and what are the long-run consequences?",qa
+What is the boiling point of water in Fahrenheit?,qa
+Who invented the telephone?,qa
+What does CPU stand for?,qa
+how far is the moon from earth,qa
+What is the chemical symbol for gold?,qa
+How do vaccines train the immune system?,qa
+Why is the sky blue?,qa
+How does a large language model generate text?,qa
+What is the difference between 4G and 5G?,qa
+"Explain how CRISPR gene editing works, from guide RNA design to DNA repair, and its main limitations.",qa
+"How do quantum computers differ from classical computers, and why are they expected to break RSA encryption?",qa
+Explain the evidence for dark matter and the main competing theories about what it is.,qa
+How do I reset my password?,support
+Where can I download my invoice?,support
+how do i change my email address,support
+Is there a dark mode?,support
+How do I cancel my subscription?,support
+"I got charged twice this month, how do I get a refund?",support
+Why does the app log me out every time I close it?,support
+How do I export all my data to CSV?,support
+"Can I share my account with my team, and how are permissions handled?",support
+"Our SSO login fails for some users but not others after we migrated to a new identity provider - what settings should we check, in what order?",support
+We need to move 200 user accounts from the old workspace to the new one without losing history or permissions. What is the full process?,support
+What time is it in Tokyo right now?,qa
+How many days are in a leap year?,qa
+What's the opposite of 'generous'?,qa
+Why do we dream?,qa
+What is the difference between empathy and sympathy?,qa
+What is 17 * 23?,reasoning
+What is 15% of 240?,reasoning
+convert 5 miles to km,reasoning
+What's 1024 divided by 16?,reasoning
+"If a shirt costs $40 after a 20% discount, what was the original price?",reasoning
+A car travels 180 km in 2.5 hours. What's its average speed in m/s?,reasoning
+"I earn $4,200 a month, pay 28% tax and spend $1,900 on rent. How much is left?",reasoning
+"A loan of $25,000 at 6.5% annual interest compounded monthly is repaid over 5 years. Work out the monthly payment and the total interest, showing every step.",reasoning
+"Three workers paint a house: A alone takes 6 days, B 9 days, C 18 days. A works the first 2 days alone, then B and C join. How many days in total?",reasoning
+Solve 2x + 3 = 11,reasoning
+Solve for y: 5y = 35,reasoning
+Simplify 3(x + 2) - x,reasoning
+Solve 2x + 3 = 11 and explain each step,reasoning
+"Solve the system: x + y = 10, 2x - y = 5",reasoning
+Factor x^2 - 5x + 6 and find the roots,reasoning
+Prove that the sum of the first n odd numbers is n^2.,reasoning
+Find all real solutions of x^4 - 5x^2 + 4 = 0 and verify each one.,reasoning
+What is the area of a circle with radius 3?,reasoning
+How many degrees are in a triangle?,reasoning
+Perimeter of a rectangle 4 by 7?,reasoning
+A ladder 10 m long leans against a wall with its foot 6 m away. How high up the wall does it reach?,reasoning
+Find the volume of a cone with radius 4 cm and height 9 cm.,reasoning
+Prove that the angle subtended by an arc at the centre of a circle is twice the angle at the circumference.,reasoning
+"A regular hexagon is inscribed in a circle of radius 10. Find the area between the circle and the hexagon, showing your working.",reasoning
+What's the probability of rolling a 6 on a fair die?,reasoning
+"If I flip a coin twice, what's the chance of two heads?",reasoning
+What is the probability of drawing two aces in a row from a deck without replacement?,reasoning
+"In a class of 30, what's the chance at least two people share a birthday?",reasoning
+"A test is 95% accurate and 1% of people have the disease. If I test positive, how likely is it I have it?",reasoning
+"In the Monty Hall problem with 5 doors where the host opens 2 empty doors, should you switch? Derive the probabilities.",reasoning
+"Estimate the expected number of rolls of a fair die until every face has appeared at least once, and explain the derivation.",reasoning
+"If all cats are animals and Tom is a cat, is Tom an animal?",reasoning
+"What comes next: 2, 4, 6, 8, ?",reasoning
+A bat and a ball cost $1.10 in total. The bat costs $1 more than the ball. How much is the ball?,reasoning
+"Three boxes are labelled apples, oranges and mixed, and all labels are wrong. You can pick one fruit from one box. How do you fix the labels?",reasoning
+Is this argument valid: if it rains the ground is wet; the ground is wet; so it rained?,reasoning
+"Five people live in five houses of different colours, each with a different pet and drink... (Einstein's riddle, full statement below). Who owns the fish? Show the deduction step by step.",reasoning
+"You have 12 coins, one of which is counterfeit and either heavier or lighter. With a balance and three weighings, find it and say whether it is heavier or lighter. Give the full strategy.",reasoning
+"What does `len([1, 2, 3])` return in Python?",reasoning
+How do I reverse a string in JavaScript?,reasoning
+what's the difference between == and === in js,reasoning
+"Write a Python function that checks if a string is a palindrome, ignoring spaces and case.",reasoning
+"Why does this loop never end? `i = 0
+while i < 10: print(i)`",reasoning
+"What is the time complexity of binary search, and why?",reasoning
+"Design and implement an LRU cache in Python with O(1) get and put, and explain your choice of data structures.",reasoning
+"Our Node service leaks memory under load: heap grows 50 MB/hour, mostly closures held by an event emitter. Walk me through diagnosing and fixing it.",reasoning
+Implement Dijkstra's algorithm for a graph with 1M edges and explain how you'd make it fast enough.,reasoning
+What should I pack for a weekend beach trip?,reasoning
+"Make a to-do list for tomorrow morning: gym, emails, groceries",reasoning
+Plan a 3-day trip to Rome on a budget of 600 euros,reasoning
+Help me plan a weekly study schedule for 3 exams in 2 weeks,reasoning
+"I have 2 hours to cook dinner for 6 people - plan the order of tasks for a roast, two sides and a dessert",reasoning
+"Plan a 3-city trip across Japan for 14 days under $4000 for two people, including transport, hotels and a daily budget.",reasoning
+"Create a 6-month plan to migrate our monolith to microservices with a team of 5, including milestones, risks and a rollback strategy.",reasoning
+"Plan our wedding for 120 guests in 8 months with a $30k budget: a timeline, a vendor list and a budget breakdown.",reasoning
+"Should I lease or buy a car if I drive 25,000 km a year? Reason it through.",reasoning
+Which is the better deal: 3 for $10 or $3.50 each with a 10% loyalty discount?,reasoning
+Summarise this in one line: The meeting is moved from Tuesday to Thursday at 3pm because the client is travelling.,generation
+"tl;dr please: We tested the new onboarding flow with 12 users. Most finished in under 5 minutes, but 4 got stuck on the payment step.",generation
+"Give me the gist of this: 'Sales grew 4% in Q3, driven by Europe, while US sales were flat.'",generation
+"Summarise this article in 3 bullet points: Remote work has reshaped city centres. Office occupancy in major cities remains around 50% of pre-pandemic levels, retailers near offices report lower footfall, and landlords are converting offices into flats. Meanwhile suburbs have seen new cafes and co-working spaces open.",generation
+Summarise the key decisions from these meeting notes: - agreed to delay launch to May - Priya owns the pricing page - budget for ads cut by 20% - next review on the 12th,generation
+"Summarise this 20-page quarterly report for the board: cover revenue, margin, churn, hiring and risks, and flag anything that changed since last quarter. [report text follows]",generation
+"Here are the transcripts of five customer interviews. Write a structured summary of the common pain points, ranked by frequency, with a supporting quote for each. [transcripts follow]",generation
+Write a short thank-you note to my neighbour for watering my plants,generation
+Draft a tweet announcing our new feature: dark mode,generation
+Write a one-line out-of-office message,generation
+"Draft release notes for v2 covering the new dashboard, faster search and two bug fixes",generation
+"Write a polite email to my landlord asking to fix the heating, which has been broken for a week",generation
+Write a 200-word product description for a handmade ceramic mug,generation
+"Write a 1500-word short story about a lighthouse keeper who finds a message in a bottle, with a twist ending.",generation
+"Draft a complete grant proposal for a community garden: background, objectives, budget, timeline and evaluation plan.",generation
+"Write a full onboarding guide for new engineers joining our team, covering setup, code review, deployment and on-call.",generation
+Make this sound more polite: 'Send me the file now.',generation
+Fix the grammar: 'me and him goes to the shop yesterday',generation
+Rewrite this in a friendlier tone: 'Your request has been denied.',generation
+Rewrite this paragraph to be more concise and professional: 'So basically we kind of think that maybe the project could be late because there are a lot of things that are not done yet.',generation
+"Turn this technical explanation into something a 10-year-old would understand: 'TCP guarantees ordered, reliable delivery of packets.'",generation
+"Rewrite our whole privacy policy (pasted below) in plain English for customers, keeping every legal obligation intact. [policy text follows]",generation
+"Rewrite this 3000-word blog post for a LinkedIn audience: shorter sections, stronger hooks, and a clear call to action. [post follows]",generation
+Translate this into French: see you tomorrow,generation
+How do you say 'thank you' in Japanese?,generation
+Translate to Spanish: Where is the train station?,generation
+"Translate this email into German, keeping the formal tone: 'Dear Mr Weber, thank you for your quick response. We would be happy to meet next week to discuss the contract.'",generation
+Translate these product instructions into Italian: 'Charge the device fully before first use. Hold the power button for 3 seconds to turn it on.',generation
+"Translate this 10-page legal contract from English to Portuguese (Brazil), keeping the clause numbering and legal terminology consistent. [contract follows]",generation
+"Localise our entire app onboarding (40 strings below) into Japanese, adapting idioms and keeping each string under the character limits given. [strings follow]",generation
+Give me 5 name ideas for a coffee shop,generation
+Write a haiku about rain,generation
+Come up with 10 creative team-building activities for a remote team,generation
+Is this ticket about billing or a bug? 'I was charged twice for March.',classification
+"Classify the sentiment of this review as positive or negative: 'Absolutely loved it, would buy again.'",classification
+Is this email spam or not spam? 'Team lunch moved to 1pm.',classification
+"Positive, negative or neutral: 'The package arrived.'",classification
+"Which department should handle this: sales, support or HR? 'I want to upgrade to the enterprise plan.'",classification
+Label this message as urgent or not urgent: 'Server is down for all customers!',classification
+"Is this headline about sports, politics or technology? 'Apple unveils new M5 chip'",classification
+Tag this as a question or a statement: 'The meeting is at 3.',classification
+"Is this review about food, service or price? 'Waited 40 minutes for a table.'",classification
+"Classify the language of this text: 'Bonjour, comment allez-vous ?'",classification
+Toxic or not toxic: 'You are an idiot.',classification
+"Which category fits: electronics, clothing or books? 'Wireless noise-cancelling headphones'",classification
+"Classify each of these 5 support tickets as billing, bug, feature request or account: 1) 'can't log in' 2) 'please add export to PDF' 3) 'invoice shows wrong VAT' 4) 'app crashes on upload' 5) 'change my email'",classification
+"Read this customer review and label its sentiment (positive, negative, mixed) and the main topic (price, quality, delivery): 'Great quality, but it took three weeks to arrive and cost more than expected.'",classification
+"Assign one of these intents to the message: cancel, upgrade, complaint, question. 'Your service has been terrible this month and I'm thinking of leaving.'",classification
+"Categorise these expenses as travel, meals, software or office: taxi 23, Slack 80, lunch with client 64, printer paper 12",classification
+"Decide whether this job posting is for an engineering, sales or design role, and explain which words gave it away: 'You'll own our Figma design system and run user research.'",classification
+"Classify these 4 news headlines by topic (world, sports, business, sci-tech): 'Fed holds rates', 'Mars rover finds water ice', 'Peace talks resume in Geneva', 'Arsenal sign new striker'",classification
+"Is this contract clause a liability limit, a termination clause or a confidentiality clause? 'Either party may end this agreement with 30 days written notice.'",classification
+"Label the emotion in this message (joy, anger, sadness, fear, surprise): 'I can't believe they cancelled the trip again, this is ridiculous.'",classification
+"Here are 50 customer feedback comments. Classify each into one of 8 themes (pricing, onboarding, performance, support, bugs, integrations, mobile, other), then give the count per theme. [comments follow]",classification
+"Classify every clause in this 30-clause supplier contract as standard, unusual or risky according to our policy below, and justify each 'risky' label. [contract and policy follow]",classification
+"Go through these 200 app store reviews and label each with sentiment and the feature it mentions, then tell me which feature drives most negative reviews. [reviews follow]",classification
+"Label each of these 40 log lines as info, warning, error or security incident, using the rules in the attached runbook. [log and runbook follow]",classification
+"Is this spam? 'CONGRATULATIONS you won a cruise, call now to claim!!!'",classification
+good night!,chat
+haha nice one,chat
+cheers mate,chat
+how's it going?,chat
+you there?,chat
+thx,chat
+"great job, really",chat
+"I just adopted a puppy and I'm so excited, any thoughts on names? actually never mind, just wanted to share",chat
+do you ever get tired of answering questions? just curious,chat
+"I'm nervous about my job interview tomorrow, just need some encouragement",chat
+"that was a weird answer you gave earlier, it made me laugh",chat
+what kind of music do you think fits a rainy Sunday?,chat
+"I want a long, honest conversation about whether I'm too hard on myself. I'll describe some recent situations and I want you to reflect back what you notice, not give me a to-do list.",chat
+"Let's role-play a friendly chat between two old friends catching up after ten years - you start, and keep it going for a while.",chat
+Your parcel could not be delivered. Pay the £1.99 redelivery fee here: royalmail-redeliver.help,chat
+"Shorten this to one sentence: 'Due to maintenance, the office will be closed Friday and reopen Monday at 9am.'",generation
+"Summarise in 10 words: 'Our customers want faster shipping more than lower prices, according to the survey.'",generation
+"Summarise this thread for someone who missed it: Anna: launch slips a week. Ben: QA found 3 blockers. Anna: fix by Wed? Ben: yes, 2 of them. Chen: the third needs the vendor.",generation
+"Summarise the plot of this chapter in a paragraph: [chapter text follows, about 2 pages]",generation
+Write a birthday message for my sister,generation
+Give me a catchy subject line for our spring sale email,generation
+Write a caption for a photo of my dog at the beach,generation
+"Write a cover letter for a junior data analyst job, highlighting my SQL and Excel skills",generation
+Draft a LinkedIn post announcing that I've joined a new company as head of design,generation
+"Write a short speech for my best friend's wedding, funny but heartfelt, about 2 minutes long",generation
+Write the first chapter (about 3000 words) of a sci-fi novel set on a generation ship where the crew discovers the destination planet doesn't exist.,generation
+"Draft a complete 10-slide investor pitch for a meal-kit startup: problem, solution, market, traction, team, financials and the ask.",generation
+"Make this more formal: 'hey, can u send the report asap?'",generation
+Paraphrase: 'The quick brown fox jumps over the lazy dog.',generation
+Rewrite this cover letter paragraph so it sounds confident rather than apologetic: 'I know I don't have much experience but I hope you'll still consider me.',generation
+Convert these bullet points into a flowing paragraph for our newsletter: - new office opens in Leeds - 20 new hires - free coffee on Fridays,generation
+Translate 'good luck' into German,generation
+What is 'I love you' in Korean?,generation
+"Translate this restaurant menu into English: 'Entrée: soupe à l'oignon. Plat: confit de canard, pommes sarladaises. Dessert: tarte tatin.'",generation
+Translate this customer complaint from Spanish to English and keep the tone: 'Llevo dos semanas esperando mi pedido y nadie me responde.',generation
+Tell me a joke about programmers,generation
+Write a limerick about a cat,generation
+Brainstorm 15 blog post ideas for a personal finance site aimed at students,generation
+Is this sentence in the past or present tense? 'She walked home.',classification
+Classify this transaction as income or expense: 'Salary payment 3200',classification
+"Is this tweet sarcastic or sincere? 'Oh great, another Monday.'",classification
+Formal or informal: 'Yo what's up',classification
+Is this a cat or dog breed: 'Siamese'?,classification
+"Which priority, P1, P2 or P3: 'Typo on the pricing page'",classification
+Is this fruit or vegetable: tomato?,classification
+"Classify this product review rating as 1-2, 3 or 4-5 stars: 'It's okay, does the job.'",classification
+"Classify these six emails as lead, customer, vendor or spam based on their first lines: [six email openings follow]",classification
+"Tag each of these survey answers with the matching NPS category (promoter, passive, detractor): '10 - love it', '7 - fine', '3 - too buggy', '9 - great support'",classification
+"Sort these 8 tasks into the Eisenhower matrix quadrants: fix prod outage, plan Q3 roadmap, reply to newsletter, renew passport next year, ...",classification
+"Classify this paragraph's reading level (primary, secondary, university) and say why: 'Photosynthesis converts light energy into chemical energy stored in glucose.'",classification
+"Determine whether each review is about the app, the delivery or the food: 'Driver was rude', 'App froze at checkout', 'Pizza was cold'",classification
+"Using the taxonomy below (20 categories, with definitions), classify each of these 120 product titles and flag the ones that fit more than one category. [taxonomy and titles follow]",classification
+"Classify each of these 25 research abstracts by study type (RCT, cohort, case-control, review, other) and by field, and list the ones you are unsure about with reasons. [abstracts follow]",classification
+"Spam or not: 'Dear friend, I am a prince and need your help moving $10M, send your bank details'",classification
+What's 7% of 350?,reasoning
+Round 3.14159 to two decimal places,reasoning
+How do I get the current date in Python?,reasoning
+"If today is Monday, what day is it in 10 days?",reasoning
+Plan my move to a new apartment in 3 weeks: what to do each week,reasoning
+What's the chance of drawing a heart from a deck of cards?,reasoning
+"What is the diagonal of a 1920x1080 screen in pixels, and its aspect ratio?",reasoning
+"If 3 notebooks and 2 pens cost $13, and 2 notebooks and 3 pens cost $12, what does each cost?",reasoning
+how do i turn on two-factor authentication,support
+What year did the first iPhone come out?,qa
+What currency does Japan use?,qa
+What does a venture capital firm look for before investing?,qa
+How long is a marathon?,qa
+Who wrote Pride and Prejudice?,qa
+What does 'ubiquitous' mean?,qa
+morning! ready to get started,chat
+aww that's sweet of you,chat
+"I can't sleep, mind chatting for a bit about anything?",chat
+Where is the Eiffel Tower?,qa
+What is inflation?,qa
+How does GPS figure out where I am?,qa
+What's the square root of 144?,reasoning
+Write a SQL query that returns the top 5 customers by total order value in 2025,reasoning
+Summarise the pros and cons in this review into two bullet lists: [review follows],generation
+Write an apology email to a customer whose order arrived damaged,generation
+Translate 'the meeting is cancelled' into Hindi,generation
+Is this a complaint or a compliment? 'Your staff went above and beyond.',classification
+"Classify these 10 bug reports by severity (critical, major, minor) using the definitions below. [definitions and reports follow]",classification
+Label each sentence in this paragraph as fact or opinion: 'Paris is in France. It is the most beautiful city. It has 2 million residents.',classification
+how do i update my billing address,support
+Where do I find my order number?,support
+can i change my username?,support
+How do I add another user to my plan?,support
+Is there a mobile app?,support
+How do I change the payment card on file?,support
+where's the logout button,support
+Can I pause my subscription instead of cancelling?,support
+How do I delete my account?,support
+My promo code isn't working,support
+how to turn off email notifications??,support
+Do you offer a student discount on the Pro plan?,support
+I never got the verification email,support
+What payment methods do you accept?,support
+How do I switch to annual billing?,support
+Can I get a copy of last month's receipt?,support
+"hi, i need help with my account",support
+Can someone from support help me please,support
+My order says delivered but nothing arrived. What should I do?,support
+I upgraded to Pro yesterday but my account still shows the free limits,support
+Why was I charged after I cancelled my trial?,support
+The app crashes every time I try to upload a photo larger than 10 MB,support
+I'm locked out after too many login attempts and the reset link has expired,support
+how do I move my files from my personal account to my company account,support
+"I was billed in USD but I'm in Germany, can the invoice show EUR and our VAT number?",support
+Sync between my phone and laptop stopped working since the last update,support
+My teammate can see the project but can't edit it even though I made them an editor,support
+I returned the item two weeks ago and still haven't been refunded,support
+"The CSV export cuts off after 1000 rows, is there a limit?",support
+Calendar invites from your app show the wrong time zone for my clients,support
+i keep getting error 403 when opening shared links from my colleague,support
+Something is wrong with my account and I don't know what to do,support
+"We're on the Team plan with 40 seats, want to move to Enterprise mid-cycle, consolidate two workspaces into one and keep a single invoice - how do proration and data migration work?",support
+"After enabling SAML SSO, new hires get duplicate accounts, old users lose their API tokens and audit logs show sign-ins from the wrong tenant. How do we untangle this?",support
+"Our webhooks stopped firing for about 6 hours yesterday, some orders were charged twice and others never fulfilled. We need to find the affected orders, refund the duplicates and replay the missed events.",support
+"I need to hand over ownership of our organisation account to a new admin, revoke the old admin's access, rotate all API keys and keep the billing history intact",support
+"Our finance team needs every invoice from the last three years split by cost centre, with the credit notes for the disputed charges matched to the right invoices",support
+"Data export for a GDPR request: we must give one customer all data we hold about them across three workspaces, then delete it everywhere except the legally required invoices",support
+"Since the migration to the new plan our usage-based charges doubled, the dashboard numbers don't match the invoice and two of our sub-accounts were billed separately. Please explain and fix.",support
+"We use your API from 12 regions and get intermittent 429s only on the EU endpoint, even though we're well under our plan's rate limit; our retries make it worse",support

@@ -1,0 +1,413 @@
+text,label
+"explain how to determine the area of a triangle using herons formula, and apply it to a triangle with side lengths 5, 6, and 7",reasoning
+find the sum of the first 10 even numbers,reasoning
+write a function that returns the maximum value in a list,reasoning
+Translate the phrase 'thank you very much' into German.,generation
+Assign a label from 'question' or 'statement' to: 'What time is it?',classification
+how many seconds are in a day,qa
+"categorize this text as 'environmental', 'political', 'economic', or 'social': 'recent laws have been introduced to regulate the use of plastic in packaging.'",classification
+"I tried to use the product for the first time, but it's not working as expected. Could you walk me through the setup process?",support
+classify this text as 'formal' or 'inform'': 'i hope this message finds you well.',classification
+How do you feel about social media and its impact on society?,chat
+Convert 3 liters to milliliters and then divide by 20.,reasoning
+Explain the concept of economic stimulus and its effectiveness in different types of economic downturns.,qa
+"Classify the text 'This is really not working at all.' as positive, negative, or neutral.",classification
+Can you help me understand how to use the new feature in the app? I've tried everything but I'm not getting it to work.,support
+"My subscription is not active, what should I do?",support
+summarise the following: the garden is full of colorful flowers and green leaves,generation
+Solve for x: 5x + 8 = 2x + 20,reasoning
+"i'm not getting notifications, what's the issue",support
+rewrite the following paragraph using simpler language: 'this solution is highly recommended.',generation
+How do I activate my account?,support
+write a persuasive speech on the importance of environmental protection,generation
+what is the difference between a cpu and a gpu,qa
+I need help with my subscription cancellation.,support
+What's your view on technology's role in education?,chat
+how many hours are in 1500 minutes,reasoning
+What is the largest ocean on Earth?,qa
+Thanks for the previous guidance. I need a follow-up chat about the best ways to build a personal website.,chat
+Rewrite the sentence: 'I like to read books.',generation
+"Thanks, you're a great assistant.",chat
+how do i contact support,support
+i need to reset my account email,support
+"Assign the correct label to: 'The website is slow and crashes frequently.' Options: positive, negative, neutral.",classification
+Classify the text as 'legal' or 'non-legal': 'The agreement outlines the terms and conditions for the partnership.',classification
+"write a detailed analysis of the impact of climate change on coastal cities, including economic, social, and environmental factors",generation
+Analyze how the rise of China has affected the balance of power in the Asia-Pacific region.,qa
+Label 'I believe in you' as 'support' or 'statement'.,classification
+"Hello, I hope you're doing well.",chat
+can you help me understand how to use the new feature in the app? i've tried everything but i'm not getting it to work,support
+Can you figure out how many ways there are to arrange the letters in 'MATHEMATICS'?,reasoning
+what is the largest ocean on earth,qa
+"Determine if this text is 'informative', 'opinionated', or 'neutral': 'The new policy is expected to improve customer satisfaction.'",classification
+"Determine the sentiment of: 'I’m confused about the instructions given.' Choose from: positive, negative, neutral.",classification
+What was the score of the 1998 World Cup final between France and Brazil?,qa
+Rewrite the historical account to focus on the causes and consequences of the event.,generation
+please help me understand what the error code 503 means and how to resolve it,support
+my account is locked. what steps do i need to take to unlock it,support
+"I’m having trouble with the app, can you help?",support
+how do i contact customer support for my account issues,support
+"Find the missing number in this sequence: 3, 6, 11, 18, 27, ...",reasoning
+translate goodnight into portuguese,generation
+plan a budget for a 3-day trip to barcelona with $1000,reasoning
+rewrite the sentence: 'i like to read books.',generation
+"solve this logic puzzle: if all dogs are animals and some animals are cats, can a cat be a dog",reasoning
+determine whether the following statement is 'fact-based' or 'opinionated': 'the new policy will definitely improve the economy.',classification
+analyze how the rise of china has affected the balance of power in the asia-pacific region,qa
+Plan a budget for a 3-day trip to Barcelona with $1000.,reasoning
+summarize the case study on the implementation of blockchain in supply chain management,generation
+calculate the surface area of a rectangular box with dimensions 4x5x6,reasoning
+How many meters are in 3.5 kilometers?,reasoning
+"my subscription is about to expire, and i want to cancel it. how do i do that",support
+"What is the function of the ozone layer in the Earth's atmosphere, and how has human activity affected its concentration?",qa
+How do I contact customer support for my account issues?,support
+"Design a budget-friendly 7-day travel itinerary for a family of four to visit Paris, including transportation, hotels, and activities.",reasoning
+what's your opinion on the use of ai in creative fields like writing and art? are there ethical concerns,chat
+Change the tone of the following sentence to be more professional: 'I think we should start working on this now.',generation
+Translate this sentence to Spanish: 'I love learning new things every day.',generation
+What is the expected number of heads in 100 coin flips if the coin is biased with probability 0.4 of landing heads?,reasoning
+"classify the text as 'academic', 'popular', or 'commercial': 'this research paper explores the evolution of quantum mechanics in the 20th century.'",classification
+what is the current status of negotiations between india and pakistan on border issues,qa
+"Explain how to determine the area of a triangle using Heron's formula, and apply it to a triangle with side lengths 5, 6, and 7.",reasoning
+assign a label from 'question' or 'statement' to: 'what time is it?',classification
+"assign the category 'fact', 'opinion', or 'question' to the text: 'is global warming a real issue or just media hype?'",classification
+"Categorize this text as 'environmental', 'political', 'economic', or 'social': 'Recent laws have been introduced to regulate the use of plastic in packaging.'",classification
+Create a schedule for a 10-week fitness plan to lose 10 pounds.,reasoning
+what is the hardest natural substance on earth,qa
+"I'm having trouble with the app, can you assist?",support
+"Write a more professional version of this message: 'Hey, can you check the report again? I still have some questions.'",generation
+what's the purpose of a balance sheet,qa
+"i need help resetting my password. i cant remember the email i used to sign up, and im not getting any confirmation emails",support
+what is the main gas in the earths atmosphere,qa
+Find the sum of the first 10 even numbers.,reasoning
+translate this german sentence to english: wie geht es dir?,generation
+Summarise the text: The teacher introduced a new lesson plan today.,generation
+Summarise the following: The garden is full of colorful flowers and green leaves.,generation
+Describe the political and economic challenges facing the African Union in promoting regional stability.,qa
+Can you help me fix the issue with my account's two-factor authentication? I can't log in and I'm worried about security.,support
+tell me about your most interesting experience,chat
+How are you doing today?,chat
+write a program that finds the square root of a number without using the math module,reasoning
+who is the highest-paid athlete in the world,qa
+can you explain the difference between bfs and dfs and when to use each,reasoning
+What is the historical significance of the 1950 World Cup and the incident known as 'Maracanazo'?,qa
+How do I add a payment method?,support
+"what are the main causes and effects of climate change, and how do they impact different regions of the world",qa
+I need to reset my account email.,support
+i need to update my billing information for my account. can you guide me through the steps,support
+What's the main economic benefit of globalization?,qa
+"Write a detailed analysis of the impact of climate change on coastal cities, including economic, social, and environmental factors.",generation
+Tell me about your most interesting experience.,chat
+write a short story about a robot who learns to feel emotions,generation
+How do I change my delivery address?,support
+"my order was shipped, but it's not arriving. what steps should i take to get it to me",support
+summarize this paragraph about renewable energy in one sentence,generation
+How do I contact customer service?,support
+what are the main differences between a sole proprietorship and a corporation,qa
+What role does the International Criminal Court play in recent international conflicts?,qa
+My account is locked. What steps do I need to take to unlock it?,support
+"hello, i hope youre doing well",chat
+what is the main role of the immune system,qa
+"determine if this text is informative, opinionated, or neutral: the new policy is expected to improve customer satisfaction.",classification
+I can't access my account. What steps should I take?,support
+Calculate the surface area of a rectangular box with dimensions 4x5x6.,reasoning
+summarize the following: the meeting is scheduled for 10 am tomorrow,generation
+create a schedule for a 10-week fitness plan to lose 10 pounds,reasoning
+My order was shipped but I haven't received it. What should I do next?,support
+rewrite this text to make it more engaging and attention-grabbing,generation
+i need help with the checkout process,support
+"Assign the genre to this text: 'In the year 2089, humans have evolved to live underwater, but one scientist discovers a way to return to the surface.'",classification
+whats your opinion on climate change,chat
+"solve this riddle: i speak without a mouth and hear without ears. i have no body, but i come alive with wind.",reasoning
+"i'm having trouble with the app, can you assist",support
+"I need to change my account settings, but I'm not sure which ones. Can you help me understand what each setting does?",support
+Write a program that finds the square root of a number without using the math module.,reasoning
+"can you write a formal proof for the statement: if a and b are integers, and a + b is even, then a and b are both even or both odd",reasoning
+How do I track my order status?,support
+how do i activate my account,support
+Write a simple fact about the moon.,generation
+"Thanks for the help, could you share your thoughts on the importance of emotional intelligence in leadership?",chat
+Rewrite this text: 'The meeting was cancelled last minute.',generation
+Write a short story about a robot who learns to feel emotions.,generation
+What's your favorite part about working with humans?,chat
+solve for x: 5x + 8 = 2x + 20,reasoning
+"Label the text as 'fiction', 'non-fiction', or 'unknown': 'In the year 2150, humans had fully evolved beyond Earth.'",classification
+"Translate this Korean text into English: '이 프로젝트는 올해 4월에 발표될 예정이며, 추가적인 수정이 필요할 수 있습니다.'",generation
+"Write a plan to start a small business selling handmade crafts, including marketing and customer acquisition.",reasoning
+"Classify the emotion in this phrase: 'This is the best day ever!' as 'happy', 'sad', or 'neutral'.",classification
+convert 3 liters to milliliters and then divide by 20,reasoning
+"i need to change my password, but i'm locked out",support
+translate this sentence to korean: 'we are excited to announce the launch of our new product.',generation
+why do we have different time zones,qa
+"im having trouble with the app, can you help",support
+what is the name of the planet closest to the sun,qa
+Write a summary of the given text about data privacy.,generation
+rewrite the given paragraph to correct grammatical errors and enhance readability,generation
+How do I change my subscription plan?,support
+how do i change my delivery address,support
+why is my account suspended,support
+"I forgot my password, how can I get it back?",support
+can you help me with my subscription renewal,support
+"What's the next letter in the pattern: A, C, E, G, ___?",reasoning
+How many hours are in 1500 minutes?,reasoning
+Why is my account suspended?,support
+"classify the emotion in this phrase: 'this is the best day ever!' as 'happy', 'sad', or 'neutral'",classification
+change the tone of the following sentence to be more professional: 'i think we should start working on this now.',generation
+What's your opinion on climate change?,chat
+what's your favorite part about working with humans,chat
+"If a square has a perimeter of 20 cm, what is the length of one side?",reasoning
+What is the current status of negotiations between India and Pakistan on border issues?,qa
+explain the concept of economic stimulus and its effectiveness in different types of economic downturns,qa
+how are you doing today,chat
+can you help me with my payment confirmation,support
+Can you help me with a billing dispute?,support
+I'm worried about my account security because I think someone has accessed it. What should I do?,support
+"assign the correct label: 'true', 'false', or 'uncertain': 'the human heart has four chambers.'",classification
+"Classify the text as 'academic', 'popular', or 'commercial': 'This research paper explores the evolution of quantum mechanics in the 20th century.'",classification
+how did the fall of the berlin wall impact the geopolitical landscape of europe and the world,qa
+How do I track my shipment?,support
+write a detailed explanation of the concept of dark matter in astrophysics,generation
+What's your favorite type of music?,chat
+what is the current status of the automotive industry's transition to electric vehicles and what are the major players involved,qa
+rewrite the following text to make it more engaging and suitable for a social media post: 'artificial intelligence is transforming industries at an unprecedented rate.',generation
+"i have a riddle: what has keys but cant open locks, has space but no room, and you can enter but never go inside",reasoning
+"Assign the correct label: 'sports', 'entertainment', 'technology', or 'education' to: 'The latest smartphone has a 5G connection and a 120Hz display.'",classification
+"design a budget-friendly 7-day travel itinerary for a family of four to visit paris, including transportation, hotels, and activities",reasoning
+categorize the passage as social or non-social: the event brought together people from different backgrounds to foster understanding.,classification
+what is the role of private equity in restructuring underperforming companies and driving value creation,qa
+"Solve this riddle: 'I speak without a mouth and hear without ears. I have no body, but I come alive with wind.'",reasoning
+Translate 'I need to go now' into Spanish.,generation
+Categorize the passage as 'social' or 'non-social': 'The event brought together people from different backgrounds to foster understanding.',classification
+do you think it's better to work from home or in the office,chat
+"i really appreciate your assistance, it's been so useful",chat
+Determine whether the following statement is 'fact-based' or 'opinionated': 'The new policy will definitely improve the economy.',classification
+what are the main environmental concerns related to the amazon rainforest,qa
+how do i merge two dictionaries in python without overwriting values,reasoning
+How do I contact support?,support
+what are the top 5 companies in the s&p 500,qa
+What is the main function of the stomach?,qa
+"i forgot my password, how can i get it back",support
+can you help me with something,chat
+Write a more formal version of the text about digital marketing.,generation
+What are the top 5 companies in the S&P 500?,qa
+"What are the main challenges in creating a universal quantum computer, and how do researchers approach these problems?",qa
+"assign the correct label to: 'the website is slow and crashes frequently.' options: positive, negative, neutral",classification
+"I really appreciate your assistance, it's been so useful.",chat
+what is the expected number of heads in 100 coin flips if the coin is biased with probability 0.4 of landing heads,reasoning
+is this a statement or a question: 'do you know where i can find information?',classification
+write a more formal version of the text about digital marketing,generation
+"translate this korean text into english: '이 프로젝트는 올해 4월에 발표될 예정이며, 추가적인 수정이 필요할 수 있습니다.'",generation
+"whats the next term in this sequence: 1, 1, 2, 3, 5, 8, ",reasoning
+Rewrite this text to make it more engaging and attention-grabbing.,generation
+"assign the label 'fact', 'opinion', or 'question' to this text: 'how can we make the world a better place?'",classification
+Translate this German sentence to English: 'Wie geht es dir?',generation
+"my order hasnt arrived, what should i do",support
+i appreciate your kindness,chat
+what's the expected number of trials needed for a binomial experiment with p=0.3 to achieve 10 successes,reasoning
+what is the largest country in the world by area,qa
+write a short reply to a thank you note,generation
+rewrite this text: the meeting was cancelled last minute.,generation
+Rewrite the given paragraph to correct grammatical errors and enhance readability.,generation
+"If a train leaves Station A at 60 mph and another leaves Station B at 40 mph towards each other, how long until they meet?",reasoning
+what role does the international criminal court play in recent international conflicts,qa
+"Categorize the text as 'science', 'history', or 'technology': 'The development of the microchip in the 1950s laid the foundation for modern computing.'",classification
+write a simple fact about the moon,generation
+Summarise the article in a way that highlights the most important statistics.,generation
+translate the phrase thank you very much into german,generation
+"How do I find the coordinates of a point that is 3 units to the right of (1, 2)?",reasoning
+how do i contact customer service,support
+Translate this sentence to Korean: 'We are excited to announce the launch of our new product.',generation
+label i believe in you as support or statement,classification
+what is the main function of the stomach,qa
+i can't access my account. what steps should i take,support
+"assign the correct label: sports, entertainment, technology, or education to: the latest smartphone has a 5g connection and a 120hz display.",classification
+can you tell me about a typical day in your life,chat
+can you rewrite this paragraph so it flows better,generation
+"find the missing number in this sequence: 3, 6, 11, 18, 27, ",reasoning
+prove that the diagonals of a parallelogram bisect each other using coordinate geometry,reasoning
+describe the political and economic challenges facing the african union in promoting regional stability,qa
+"if a train leaves station a at 60 mph and another leaves station b at 40 mph towards each other, how long until they meet",reasoning
+How would you logically deduce the truth value of a statement if all the premises are known?,reasoning
+"i need to calculate the compound interest for a given principal, rate, and time. can you help with the formula",reasoning
+How did the 1986 FIFA World Cup final between Argentina and West Germany unfold?,qa
+"If the probability of success in each trial is 0.2, what's the probability that the first success occurs on the 5th trial?",reasoning
+what are the main reasons behind the recent protests in hong kong,qa
+"determine the sentiment of: im confused about the instructions given. choose from: positive, negative, neutral",classification
+Explain the process by which a country can join the United Nations and the challenges it may face.,qa
+Can you help me with my payment confirmation?,support
+"Design a 7-day itinerary for visiting Barcelona, including museums and beaches.",reasoning
+"Assign the label 'fact', 'opinion', or 'question' to this text: 'How can we make the world a better place?'",classification
+How many NBA championships has the Boston Celtics won?,qa
+Translate the research paper abstract into Japanese.,generation
+Why do we have different time zones?,qa
+Rewrite the sentence 'He ran quickly' in passive voice.,reasoning
+Can you rewrite this paragraph so it flows better?,generation
+"i need to update my contact details, but i dont know how. could you help me find the section",support
+What's your opinion on the use of AI in creative fields like writing and art? Are there ethical concerns?,chat
+Why is my account not working?,support
+I need to update my billing information for my account. Can you guide me through the steps?,support
+my order was shipped but i havent received it. what should i do next,support
+how do i track my shipment,support
+"if a square has a perimeter of 20 cm, what is the length of one side",reasoning
+"Solve this logic puzzle: If all dogs are animals and some animals are cats, can a cat be a dog?",reasoning
+Develop a multi-step plan to improve my public speaking skills in 6 months.,reasoning
+What is the main gas in the Earth's atmosphere?,qa
+translate the sentence i love to travel into italian,generation
+translate 'i need to go now' into spanish,generation
+develop a multi-step plan to improve my public speaking skills in 6 months,reasoning
+"write a more professional version of this message: hey, can you check the report again? i still have some questions.",generation
+convert 2.5 liters to milliliters and then to cubic centimeters,reasoning
+Convert 2.5 liters to milliliters and then to cubic centimeters.,reasoning
+Write a function that returns the maximum value in a list.,reasoning
+rewrite the historical account to focus on the causes and consequences of the event,generation
+"classify this text as 'scientific', 'political', or 'entertainment': 'the president announced a new policy today.'",classification
+"i need to change my account settings, but im not sure which ones. can you help me understand what each setting does",support
+whats the probability of rolling a sum of 7 with two six-sided dice,reasoning
+What's the purpose of a balance sheet?,qa
+Classify this text as 'formal' or 'inform'': 'I hope this message finds you well.',classification
+Who is the highest-paid athlete in the world?,qa
+whats your view on technologys role in education,chat
+"classify the text 'the delivery was late and the package was damaged.' as positive, negative, or neutral",classification
+Do you think it's better to work from home or in the office?,chat
+Write a short description of a product for an e-commerce site.,generation
+What is the role of a compiler in programming?,qa
+explain the process by which a country can join the united nations and the challenges it may face,qa
+Can you tell me about a typical day in your life?,chat
+Classify the phrase 'Let's go to the park' as 'invitation' or 'statement'.,classification
+what's the main economic benefit of globalization,qa
+"classify the text 'this is really not working at all.' as positive, negative, or neutral",classification
+Summarize this paragraph about renewable energy in one sentence.,generation
+How many seconds are in a day?,qa
+How do I merge two dictionaries in Python without overwriting values?,reasoning
+Design a simple experiment to test the effect of light on plant growth. Include variables and controls.,reasoning
+"how do i find the coordinates of a point that is 3 units to the right of (1, 2)",reasoning
+Summarize the following: The meeting is scheduled for 10 AM tomorrow.,generation
+Write a persuasive speech on the importance of environmental protection.,generation
+How did the fall of the Berlin Wall impact the geopolitical landscape of Europe and the world?,qa
+"what is the function of the ozone layer in the earth's atmosphere, and how has human activity affected its concentration",qa
+how do i change my subscription plan,support
+write a short description of a product for an e-commerce site,generation
+"Assign the category 'fact', 'opinion', or 'question' to the text: 'Is global warming a real issue or just media hype?'",classification
+Translate 'Goodnight' into Portuguese.,generation
+"I need to update my contact details, but I don't know how. Could you help me find the section?",support
+classify the tone of the text as 'urgent' or 'non-urgent': 'please respond to this email immediately as the deadline is approaching.',classification
+can you help me fix the issue with my accounts two-factor authentication? i cant log in and im worried about security,support
+can you help me with a billing dispute,support
+classify the input: this is the best i can do. as positive or neutral,classification
+how do i add a payment method,support
+can you figure out how many ways there are to arrange the letters in 'mathematics',reasoning
+how do i track my order status,support
+"My subscription is about to expire, and I want to cancel it. How do I do that?",support
+describe the historical background of the ongoing conflict between israel and hamas,qa
+"design a 7-day itinerary for visiting barcelona, including museums and beaches",reasoning
+solve 3x + 5 = 20 for x,reasoning
+Sumalyze the content of this long document in 200 words.,generation
+What is the main reason for the Earth's rotation?,qa
+I appreciate your kindness.,chat
+Can you help me with something?,chat
+"Can you write a formal proof for the statement: If a and b are integers, and a + b is even, then a and b are both even or both odd.",reasoning
+Write a formal letter requesting a leave of absence.,generation
+how many meters are in 3.5 kilometers,reasoning
+"write a plan to start a small business selling handmade crafts, including marketing and customer acquisition",reasoning
+classify the text as 'legal' or 'non-legal': 'the agreement outlines the terms and conditions for the partnership.',classification
+i want to cancel my account but i don't want to lose my data. what's the best way to do this,support
+"thanks for the help, could you share your thoughts on the importance of emotional intelligence in leadership",chat
+Rewrite the sentence 'He was late for work' with more context.,generation
+Rewrite the following paragraph using simpler language: 'This solution is highly recommended.',generation
+What is the hardest natural substance on Earth?,qa
+Write a short story about a person who discovers a hidden room in their house.,generation
+how did the 1986 fifa world cup final between argentina and west germany unfold,qa
+"What's the next term in this sequence: 1, 1, 2, 3, 5, 8, ?",reasoning
+What is the primary language spoken in Germany?,qa
+sumalyze the content of this long document in 200 words,generation
+Classify the tone of the text as 'urgent' or 'non-urgent': 'Please respond to this email immediately as the deadline is approaching.',classification
+summarise the article in a way that highlights the most important statistics,generation
+"i forgot my login details, can i get help",support
+how would you logically deduce the truth value of a statement if all the premises are known,reasoning
+What's the expected number of trials needed for a binomial experiment with p=0.3 to achieve 10 successes?,reasoning
+"categorize the text as science, history, or technology: the development of the microchip in the 1950s laid the foundation for modern computing.",classification
+What is the main role of the immune system?,qa
+rewrite the sentence 'he ran quickly' in passive voice,reasoning
+Classify the input: 'This is the best I can do.' as 'positive' or 'neutral'.,classification
+Calculate the surface area of a cylinder with radius 2 cm and height 7 cm.,reasoning
+Translate the sentence 'I love to travel' into Italian.,generation
+how do you feel about social media and its impact on society,chat
+im worried about my account security because i think someone has accessed it. what should i do,support
+translate goodnight to russian,generation
+"translate this essay into italian, preserving the original meaning and tone",generation
+"Label the text as 'technology', 'health', or 'business': 'This startup is revolutionizing the way we track our fitness goals.'",classification
+"I need to change my password, but I'm locked out.",support
+"label the text as fiction, non-fiction, or unknown: in the year 2150, humans had fully evolved beyond earth.",classification
+"I have a riddle: What has keys but can't open locks, has space but no room, and you can enter but never go inside?",reasoning
+What is the current status of the automotive industry's transition to electric vehicles and what are the major players involved?,qa
+"i tried to use the product for the first time, but it's not working as expected. could you walk me through the setup process",support
+what is the main reason for the earth's rotation,qa
+"whats the next letter in the pattern: a, c, e, g, ___",reasoning
+Can you explain the difference between BFS and DFS and when to use each?,reasoning
+what is the significance of the large hadron collider,qa
+who is the current prime minister of india,qa
+What is the main religion in China?,qa
+thanks for the previous guidance. i need a follow-up chat about the best ways to build a personal website,chat
+design a simple experiment to test the effect of light on plant growth. include variables and controls,reasoning
+"I need help resetting my password. I can't remember the email I used to sign up, and I'm not getting any confirmation emails.",support
+how many nba championships has the boston celtics won,qa
+"what are the main challenges in creating a universal quantum computer, and how do researchers approach these problems",qa
+What is the largest country in the world by area?,qa
+Summarize the case study on the implementation of blockchain in supply chain management.,generation
+What are the main environmental concerns related to the Amazon rainforest?,qa
+what is the historical significance of the 1950 world cup and the incident known as maracanazo,qa
+Write a short reply to a thank you note.,generation
+Translate 'Goodnight' to Russian.,generation
+rewrite the sentence he was late for work with more context,generation
+i need help with my subscription cancellation,support
+Solve 3x + 5 = 20 for x.,reasoning
+"Assign the correct label: 'true', 'false', or 'uncertain': 'The human heart has four chambers.'",classification
+"What are the main causes and effects of climate change, and how do they impact different regions of the world?",qa
+Is this a statement or a question: 'Do you know where I can find information?',classification
+"I need to calculate the compound interest for a given principal, rate, and time. Can you help with the formula?",reasoning
+"My order hasn't arrived, what should I do?",support
+What is the name of the planet closest to the sun?,qa
+calculate the surface area of a cylinder with radius 2 cm and height 7 cm,reasoning
+Who is the current Prime Minister of India?,qa
+I need help with the checkout process.,support
+what's your favorite type of music,chat
+classify the phrase lets go to the park as invitation or statement,classification
+Rewrite the following text to make it more engaging and suitable for a social media post: 'Artificial intelligence is transforming industries at an unprecedented rate.',generation
+What are the main differences between a sole proprietorship and a corporation?,qa
+what is the primary language spoken in germany,qa
+what was the score of the 1998 world cup final between france and brazil,qa
+What's the probability of rolling a sum of 7 with two six-sided dice?,reasoning
+"label the text as 'technology', 'health', or 'business': 'this startup is revolutionizing the way we track our fitness goals.'",classification
+"assign the genre to this text: in the year 2089, humans have evolved to live underwater, but one scientist discovers a way to return to the surface.",classification
+why is my account not working,support
+"My order was shipped, but it's not arriving. What steps should I take to get it to me?",support
+Classify: 'Please send me the report' as 'request' or 'statement'.,classification
+"my subscription is not active, what should i do",support
+"Thanks, AI, what do you think about the future of renewable energy and its potential to replace fossil fuels?",chat
+"Classify the text 'The delivery was late and the package was damaged.' as positive, negative, or neutral.",classification
+"thanks, ai, what do you think about the future of renewable energy and its potential to replace fossil fuels",chat
+write a summary of the given text about data privacy,generation
+summarise the text: the teacher introduced a new lesson plan today,generation
+translate this sentence to spanish: 'i love learning new things every day.',generation
+Write a detailed explanation of the concept of dark matter in astrophysics.,generation
+What is the role of private equity in restructuring underperforming companies and driving value creation?,qa
+Please help me understand what the error code 503 means and how to resolve it.,support
+what is the main religion in china,qa
+write a short story about a person who discovers a hidden room in their house,generation
+translate the research paper abstract into japanese,generation
+Describe the historical background of the ongoing conflict between Israel and Hamas.,qa
+classify: please send me the report as request or statement,classification
+I want to cancel my account but I don't want to lose my data. What's the best way to do this?,support
+"I forgot my login details, can I get help?",support
+"I’m not getting notifications, what’s the issue?",support
+"Classify this text as 'scientific', 'political', or 'entertainment': 'The president announced a new policy today.'",classification
+write a formal letter requesting a leave of absence,generation
+"Translate this essay into Italian, preserving the original meaning and tone.",generation
+"thanks, you're a great assistant",chat
+Prove that the diagonals of a parallelogram bisect each other using coordinate geometry.,reasoning
+What is the significance of the Large Hadron Collider?,qa
+What is the difference between a CPU and a GPU?,qa
+What are the main reasons behind the recent protests in Hong Kong?,qa
+"if the probability of success in each trial is 0.2, whats the probability that the first success occurs on the 5th trial",reasoning
+Can you help me with my subscription renewal?,support
+what is the role of a compiler in programming,qa

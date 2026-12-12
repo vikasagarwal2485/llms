@@ -27,3 +27,6 @@ pre_trained_gpt_style_model.ipynb
 pre_trained_gpt_weights_model.py
 pre_trained_gpt_weights_model.ipynb
 pre_trained_classifier_gpt_weights_model.ipynb
+
+# Teacher-model cache for the routing dataset build (re-creatable)
+datasets/routing/.cache/

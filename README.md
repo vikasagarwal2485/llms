@@ -11,13 +11,16 @@ common.py              GPT core: GPTModel, generate_text_simple, load_weights_in
 gpt_download.py        downloads and loads OpenAI GPT-2 weights into gpt2/<size>/        (shared)
 classifier_model/      text classification package
   config.py data.py model.py train.py metrics.py bundle.py predict.py multitask.py server.py
+  taxonomy.py routing.py llm_backend.py routing_data.py route_eval.py   routing (POST /route)
   common_classifier.py               training loop and last-token pooling helpers
   pre_trained_classifier_gpt_weights_model.py   minimal example: classify with the spam model
-tasks/                 one YAML config per classification task (spam.yaml, ag_news.yaml)
+tasks/                 one YAML config per classification task (spam, ag_news, intent, label, difficulty)
+  routing/taxonomy.yaml  the routing vocabulary
 datasets/              datasets kept in git
   spam/                SMS spam splits and raw TSV, the-verdict.txt (sample text for generation)
   ag_news/             4-class news topics sample (regenerate with examples/prepare_ag_news.py)
-examples/              dataset preparation scripts (prepare_ag_news.py)
+  routing/             routing dataset: gold.csv (hand-checked) and per-head splits (examples/prepare_routing.py)
+examples/              dataset preparation scripts (prepare_ag_news.py, prepare_routing.py)
 tests/                 pytest suite
 openspec/              specs and change history (OpenSpec)
 
@@ -139,6 +142,102 @@ Tasks whose frozen layers are identical (the default `trainable: {last_blocks: 1
 ```bash
 .myenv/bin/python -m pytest
 ```
+
+## Routing (`/route`)
+
+A router (for example an agent platform deciding which agent and model answer a request) needs three facts about each request: what is asked (**intent**), what it is about (**label**) and how hard it is (**difficulty**). This repo answers them with three classifier heads, and gives the same answer from a chat model when no classifier is trained.
+
+### The taxonomy
+
+[`tasks/routing/taxonomy.yaml`](tasks/routing/taxonomy.yaml) is the single, versioned vocabulary:
+
+| Intent | Labels it may carry |
+|---|---|
+| `chat` | `none`, `spam` |
+| `qa` | `world`, `sports`, `business`, `sci-tech`, `none`, `spam` |
+| `support` | `product`, `none`, `spam` |
+| `reasoning` | `arithmetic`, `algebra`, `geometry`, `probability`, `logic`, `code`, `planning`, `none`, `spam` |
+| `generation` | `summarise`, `draft`, `rewrite`, `translate`, `none`, `spam` |
+| `classification` | `none`, `spam` |
+
+Difficulty levels are `simple` [0, 0.35), `moderate` [0.35, 0.75) and `complex` [0.75, 1], with score anchors 0.15, 0.55 and 0.85. The ids match the eval_platform task catalog. When you change the file, bump `version`, rebuild the dataset and retrain the heads. A new version re-checks every cached teacher request, because the checker answers in the taxonomy's vocabulary.
+
+Version 2 split `support` (the user's account, billing, orders or the product) from `qa` (general knowledge), so the platform can send help-center requests to a documents-backed agent and factual questions elsewhere.
+
+### 1. Build the dataset
+
+```bash
+.myenv/bin/python examples/prepare_routing.py --teacher "http://localhost:11434#qwen3:8b#effort=none" --gold-candidates 80
+```
+
+The build does the following:
+
+- **Imports** AG News topics, SMS spam (`spam`) and a sample of SMS ham (`none`, `--ham-rows 300`), for the label head only. Each value is capped at `--max-per-value 400` training rows.
+- **Generates** requests with a teacher chat model for every allowed (intent, label, level) cell (`--per-cell 40`).
+- **Cross-checks** each request: the same model, or `--checker`, classifies it without seeing the cell. A row is kept when the intents agree, and it takes the checker's label and level, because generators often drift from the cell they were asked for. `--extra-batches LABEL=N` generates more batches for a label that stays short.
+- **Adds the casual form** of every train and val request: lower case, no closing `?.!`, apostrophes sometimes dropped. The teacher writes tidy sentences, and without these forms the heads key on capitals and question marks: "what is the capital of spain" was classed as generation. A casual form that equals a gold row is left out. `--no-casual` turns this off.
+- **Writes** `datasets/routing/{intent,label,difficulty}/{train,val,test}.csv` and a coverage report in `datasets/routing/report.md`.
+
+Teacher calls are cached in `datasets/routing/.cache/`, so a re-run calls no model unless you pass `--regenerate`. `#effort=none` turns off qwen3's thinking, which takes a call from about 8 s to about 2 s.
+
+The test split of every head is **`datasets/routing/gold.csv`**, which a person checks by hand (columns `text,intent,label,difficulty`). The build never writes it. `--gold-candidates N` writes `gold_candidates.csv` with teacher drafts for you to review and copy from. Rows copied into gold are dropped from training automatically. The build fails until `gold.csv` exists, and when any head value has fewer than `--min-train` (50) training rows.
+
+### 2. Train the heads
+
+```bash
+for t in intent label difficulty; do .myenv/bin/python -m classifier_model.train tasks/$t.yaml; done
+```
+
+After a server restart, `POST /classify` also returns `intent`, `label` and `difficulty`.
+
+### 3. Route
+
+```bash
+.myenv/bin/python -m classifier_model.server \
+  --llm-base-url http://localhost:11434 --llm-model qwen3:8b --llm-reasoning-effort none   # the llm backend is optional
+
+curl localhost:8000/taxonomy          # version, hash, intents with allowed_labels, labels, levels
+
+curl -X POST localhost:8000/route -H 'content-type: application/json' -d '{"text": "Solve 2x + 3 = 11"}'
+# {"result": {"intent": {"value": "reasoning", "confidence": 0.97},
+#             "label": {"value": "algebra", "confidence": 0.91},
+#             "difficulty": {"value": "moderate", "score": 0.52, "confidence": 0.74},
+#             "adjusted": [], "taxonomy_version": 2,
+#             "source": {"backend": "classifier", "model": "classifier_model", "latency_ms": 31.0, "prompt_hash": null}}}
+
+curl -X POST localhost:8000/route -H 'content-type: application/json' \
+  -d '{"texts": ["hi there", "Translate into French: good night"], "backend": "llm"}'
+```
+
+- **`backend`:** `classifier` (the default; change it with `--route-default-backend`) or `llm`. Both return the same shape.
+- **Coherence:** the label is always one the intent allows. If the label head's top class isn't allowed, the most probable allowed label is used and `adjusted` lists `label`. The difficulty score always lies inside the returned level's range.
+- **llm backend:** works with any OpenAI-compatible chat-completions endpoint, such as Ollama, or OpenAI with `--llm-base-url https://api.openai.com/v1 --llm-model o3-mini --llm-reasoning --llm-api-key-env OPENAI_API_KEY`.
+  - Pass the **name** of the environment variable that holds the key; the key itself never appears in responses or logs.
+  - Replies are checked against the taxonomy and retried once if invalid.
+- **Errors:**
+  - 422: invalid body.
+  - 503: the classifier heads are missing or out of step with the taxonomy, or the llm backend is not configured.
+  - 502: the model's answer is invalid twice, or the endpoint fails.
+  - 504: the endpoint times out.
+
+### 4. Evaluate
+
+```bash
+.myenv/bin/python -m classifier_model.route_eval --gold datasets/routing/gold.csv \
+  --backend classifier --backend "llm:http://localhost:11434#qwen3:8b#effort=none" --gate classifier
+```
+
+The report is written to `reports/routing/<timestamp>.{md,json}`. It contains:
+
+- per backend:
+  - accuracy, macro-F1 and a confusion matrix per field;
+  - difficulty exact and within-one-level accuracy, and score error;
+  - the share of answers with an adjusted label;
+  - p50 and p95 latency, and failures by type;
+- coverage and accuracy at confidence 0.5–0.9, to choose a caller's `min_confidence`;
+- agreement between backends, with example disagreements.
+
+A gated backend must meet intent macro-F1 0.85, label macro-F1 0.80, difficulty exact 0.70 and within-one 0.95 (`--target-*` changes them), or the command exits 1.
 
 ## How it works
 

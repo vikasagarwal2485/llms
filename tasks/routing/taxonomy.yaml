@@ -1,0 +1,65 @@
+# The routing vocabulary: what a request is asking (intent), what it is about (label) and how hard it is (difficulty).
+#
+# Single source for the routing dataset build, the `intent`, `label` and `difficulty` classifier heads, the chat-model
+# routing backend's prompt and JSON schema, and `GET /taxonomy`. Ids match the eval_platform task catalog (intents,
+# domains, difficulty bands), so the platform maps the heads one-to-one. Bump `version` on any change, then rebuild the
+# dataset and retrain the heads.
+version: 2
+
+intents:
+  chat:
+    description: Greetings, small talk, thanks, opinions and conversational follow-ups.
+    examples: ["hi there", "thanks, that helped", "what do you think about that?"]
+    labels: []
+  qa:
+    description: A factual question answered from general knowledge - not about the user's own account or the product.
+    examples: ["What is the capital of Finland?", "Who won the 2022 World Cup?", "Why is the sky blue?"]
+    labels: [world, sports, business, sci-tech]
+  # v2: split from qa - a help-center request is answered from the product's documents, a factual one is not.
+  support:
+    description: A question or problem about the user's account, billing, orders or the product - how to use it, or
+      something that went wrong.
+    examples: ["How do I add a teammate to my workspace?", "My card was declined when I upgraded my plan",
+               "The app crashes whenever I open settings"]
+    labels: [product]
+  reasoning:
+    description: A problem that needs several steps - maths, logic, code or planning.
+    examples: ["What is 17 * 23?", "Solve 2x + 3 = 11", "Plan a 3-city trip under $2000"]
+    labels: [arithmetic, algebra, geometry, probability, logic, code, planning]
+  generation:
+    description: Write, rewrite, summarise or translate a text.
+    examples: ["Summarise this article", "Draft release notes for v2", "Translate this into French"]
+    labels: [summarise, draft, rewrite, translate]
+  classification:
+    description: Assign one label from a given set to a given text.
+    examples: ["Is this ticket about billing or a bug?"]
+    labels: []
+
+labels:
+  world: {description: "World news, politics, countries and international affairs."}
+  sports: {description: "Sports, teams, athletes, matches and competitions."}
+  business: {description: "Business, companies, markets, finance and the economy."}
+  sci-tech: {description: "Science, technology, computing and research."}
+  product: {description: "Using, configuring or troubleshooting the product, the user's account, billing or orders."}
+  arithmetic: {description: "Calculations with numbers: sums, products, percentages, unit conversions."}
+  algebra: {description: "Equations, unknowns, expressions and their manipulation."}
+  geometry: {description: "Shapes, angles, areas, volumes and coordinates."}
+  probability: {description: "Chance, odds, expected values and statistics."}
+  logic: {description: "Puzzles, deductions, riddles and formal logic."}
+  code: {description: "Writing, explaining or debugging program code or algorithms."}
+  planning: {description: "Schedules, itineraries, budgets and multi-step plans."}
+  summarise: {description: "Make a given text shorter while keeping its meaning."}
+  draft: {description: "Write a new text: an email, notes, a story, a description."}
+  rewrite: {description: "Change the tone, style or wording of a given text."}
+  translate: {description: "Put a given text into another language."}
+  none:
+    description: No subject from the intent's labels applies.
+    any_intent: true
+  spam:
+    description: Unsolicited advertising, scams, prize or lottery bait, or phishing.
+    any_intent: true
+
+difficulty:
+  - {id: simple, from: 0.0, to: 0.35, anchor: 0.15, description: "A greeting, one fact or one short step."}
+  - {id: moderate, from: 0.35, to: 0.75, anchor: 0.55, description: "A few steps, some context or an explanation."}
+  - {id: complex, from: 0.75, to: 1.0, anchor: 0.85, description: "A long multi-step proof, plan, analysis or text."}

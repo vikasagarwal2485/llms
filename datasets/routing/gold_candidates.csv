@@ -1,0 +1,305 @@
+text,intent,label,difficulty,source,split
+"What are the most common misconceptions people have about climate change, and how can we address them?",chat,none,complex,teacher:qwen3:8b,pool
+"Hey, just wanted to say hi!",chat,none,simple,teacher:qwen3:8b,pool
+Thanks for the quick response!,chat,none,simple,teacher:qwen3:8b,pool
+What's your favorite color?,chat,none,simple,teacher:qwen3:8b,pool
+"Hey, how do you feel about today?",chat,none,simple,teacher:qwen3:8b,pool
+Do you think it's important to be polite in conversations?,chat,none,simple,teacher:qwen3:8b,pool
+What do you think about the weather today?,chat,none,simple,teacher:qwen3:8b,pool
+Thanks for helping me out today!,chat,none,simple,teacher:qwen3:8b,pool
+I'm feeling a bit down today. Is there anything you'd like to talk about?,chat,none,simple,teacher:qwen3:8b,pool
+I wanted to say thanks for your kindness!,chat,none,simple,teacher:qwen3:8b,pool
+What's something you're not good at?,chat,none,simple,teacher:qwen3:8b,pool
+Thanks for being such a helpful assistant!,chat,none,simple,teacher:qwen3:8b,pool
+Thanks for being here!,chat,none,simple,teacher:qwen3:8b,pool
+I appreciate your help!,chat,none,simple,teacher:qwen3:8b,pool
+I really appreciate your support!,chat,none,simple,teacher:qwen3:8b,pool
+Do you think AI will replace humans in the future?,chat,none,simple,teacher:qwen3:8b,pool
+"Hey, could I ask you a question?",chat,none,simple,teacher:qwen3:8b,pool
+Thanks for your support!,chat,none,simple,teacher:qwen3:8b,pool
+I'm just looking for someone to chat with!,chat,none,simple,teacher:qwen3:8b,pool
+"Hey, can you help me with something quick?",chat,none,simple,teacher:qwen3:8b,pool
+What's a simple way to start a conversation?,chat,none,simple,teacher:qwen3:8b,pool
+Thanks for being so friendly!,chat,none,simple,teacher:qwen3:8b,pool
+"Hey, how's your day going?",chat,none,simple,teacher:qwen3:8b,pool
+What's the weather like today?,chat,none,simple,teacher:qwen3:8b,pool
+What's something you're good at?,chat,none,simple,teacher:qwen3:8b,pool
+"Hey, is there anything you're curious about?",chat,none,simple,teacher:qwen3:8b,pool
+Thanks for your patience!,chat,none,simple,teacher:qwen3:8b,pool
+What's the best way to start a conversation?,chat,none,simple,teacher:qwen3:8b,pool
+What's your opinion on social media?,chat,none,simple,teacher:qwen3:8b,pool
+"Hey, I was wondering if you're available for a chat.",chat,none,simple,teacher:qwen3:8b,pool
+Thanks for your guidance!,chat,none,simple,teacher:qwen3:8b,pool
+"Hey, do you enjoy chatting with people?",chat,none,simple,teacher:qwen3:8b,pool
+Is this a statement or a question: 'Do you know where I can find information?',classification,none,simple,teacher:qwen3:8b,pool
+Assign label 'formal' or 'informal' to: 'I would appreciate your assistance.',classification,none,simple,teacher:qwen3:8b,pool
+Assign a label from 'question' or 'statement' to: 'What time is it?',classification,none,simple,teacher:qwen3:8b,pool
+Is 'Do you like coffee?' a question or a statement?,classification,none,simple,teacher:qwen3:8b,pool
+Assign a label from 'question' or 'statement' to: 'Did you finish your work?',classification,none,simple,teacher:qwen3:8b,pool
+Classify: 'Nice weather today!' as 'positive' or 'neutral'.,classification,none,simple,teacher:qwen3:8b,pool
+Label the text 'I have a question' as 'statement' or 'question'.,classification,none,simple,teacher:qwen3:8b,pool
+Label this text: 'I love pizza' as either 'positive' or 'negative'.,classification,none,simple,teacher:qwen3:8b,pool
+Label the text 'This is a test' as 'fact' or 'statement'.,classification,none,simple,teacher:qwen3:8b,pool
+Classify: 'I really enjoy this' as 'positive' or 'neutral'.,classification,none,simple,teacher:qwen3:8b,pool
+Is the text 'Thanks for your help' a 'gratitude' or 'greeting'?,classification,none,simple,teacher:qwen3:8b,pool
+Is 'Can you help me?' a 'question' or 'statement'?,classification,none,simple,teacher:qwen3:8b,pool
+Classify: 'Please send me the report' as 'request' or 'statement'.,classification,none,simple,teacher:qwen3:8b,pool
+Classify: 'I think this is great' as 'positive' or 'neutral'.,classification,none,simple,teacher:qwen3:8b,pool
+Is the text 'Thanks for your support' a 'gratitude' or 'greeting'?,classification,none,simple,teacher:qwen3:8b,pool
+Label the text 'The sky is blue' as 'fact' or 'opinion'.,classification,none,simple,teacher:qwen3:8b,pool
+Assign a label from 'positive' or 'neutral' to: 'This is okay.',classification,none,simple,teacher:qwen3:8b,pool
+Label the text 'Let’s meet at 3 PM' as 'request' or 'statement'.,classification,none,simple,teacher:qwen3:8b,pool
+"Is this text a 'greeting' or 'statement': 'Hi, how’s everyone?'",classification,none,simple,teacher:qwen3:8b,pool
+Label the text 'I’m feeling great today' as 'positive' or 'neutral'.,classification,none,simple,teacher:qwen3:8b,pool
+Label this text as 'formal' or 'informal': 'I would like to request assistance.',classification,none,simple,teacher:qwen3:8b,pool
+Assign label 'positive' or 'negative' to: 'This product is terrible.',classification,none,simple,teacher:qwen3:8b,pool
+Label the text 'I will meet you there' as 'fact' or 'statement'.,classification,none,simple,teacher:qwen3:8b,pool
+Assign label 'fact' or 'opinion' to: 'The Earth orbits the Sun.',classification,none,simple,teacher:qwen3:8b,pool
+Classify: 'Please help me with this' as 'request' or 'statement'.,classification,none,simple,teacher:qwen3:8b,pool
+Label this as 'formal' or 'informal': 'I’m writing to ask a question.',classification,none,simple,teacher:qwen3:8b,pool
+Classify: 'I like chocolate' as 'positive' or 'neutral'.,classification,none,simple,teacher:qwen3:8b,pool
+Is the text 'I feel happy today' a 'positive' or 'neutral'?,classification,none,simple,teacher:qwen3:8b,pool
+Assign a label from 'question' or 'statement' to: 'Did you read the email?',classification,none,simple,teacher:qwen3:8b,pool
+Classify: 'I believe in you' as 'positive' or 'neutral'.,classification,none,simple,teacher:qwen3:8b,pool
+Classify this text as 'formal' or 'inform'': 'I hope this message finds you well.',classification,none,simple,teacher:qwen3:8b,pool
+Is this a 'statement' or 'question': 'Are you coming to the meeting?',classification,none,simple,teacher:qwen3:8b,pool
+Write a persuasive letter to a local council about improving public transport.,generation,draft,complex,teacher:qwen3:8b,pool
+Write a description of a sunset that evokes a sense of nostalgia.,generation,draft,moderate,teacher:qwen3:8b,pool
+Write a short story about a brave knight and a dragon.,generation,draft,simple,teacher:qwen3:8b,pool
+Write a comprehensive analysis of the impact of climate change on coastal ecosystems over the past century.,generation,none,complex,teacher:qwen3:8b,pool
+Write a paragraph explaining why renewable energy is important for the future.,generation,none,moderate,teacher:qwen3:8b,pool
+Rewrite the sentence: 'The car broke down on the highway.',generation,none,simple,teacher:qwen3:8b,pool
+Change the tone of this statement to be more persuasive: 'It would be beneficial to consider alternative approaches.',generation,rewrite,moderate,teacher:qwen3:8b,pool
+Rewrite the text in a more formal tone: 'We should consider all options before making a decision.',generation,rewrite,simple,teacher:qwen3:8b,pool
+Summarise the given text about renewable energy in one paragraph.,generation,summarise,moderate,teacher:qwen3:8b,pool
+Summarise the text: The museum displays ancient artifacts from various cultures.,generation,summarise,simple,teacher:qwen3:8b,pool
+"Translate this academic paper into French, preserving the scientific terminology.",generation,translate,complex,teacher:qwen3:8b,pool
+Translate 'I love coffee' into French.,generation,translate,simple,teacher:qwen3:8b,pool
+Write a description of a mountain landscape in a poetic style.,generation,draft,moderate,teacher:qwen3:8b,pool
+Write an email to a client thanking them for their business.,generation,draft,simple,teacher:qwen3:8b,pool
+Write a detailed explanation of the theory of relativity in layman's terms.,generation,none,complex,teacher:qwen3:8b,pool
+Rewrite the following paragraph to make it more persuasive: 'It is important to protect the environment for future generations.',generation,none,moderate,teacher:qwen3:8b,pool
+Rewrite this text: 'The team won the match with a great effort.',generation,none,simple,teacher:qwen3:8b,pool
+"Rewrite this paragraph in a more engaging way: 'The project has taken longer than expected, and there are some issues that need to be addressed.'",generation,rewrite,moderate,teacher:qwen3:8b,pool
+Change the wording of the text to be more professional: 'Let me know when you're ready.',generation,rewrite,simple,teacher:qwen3:8b,pool
+Write a summary of the article about cryptocurrency trends.,generation,summarise,moderate,teacher:qwen3:8b,pool
+Write a shorter version of: The meeting was productive and all decisions were made.,generation,summarise,simple,teacher:qwen3:8b,pool
+"Translate this complex legal contract into English, clarifying ambiguous terms.",generation,translate,complex,teacher:qwen3:8b,pool
+Translate 'Thank you for your help' into Italian.,generation,translate,simple,teacher:qwen3:8b,pool
+Write a formal letter to a professor requesting an extension on an assignment.,generation,draft,moderate,teacher:qwen3:8b,pool
+Write a friendly greeting for a customer service email.,generation,draft,simple,teacher:qwen3:8b,pool
+Write a persuasive essay arguing for the importance of mental health awareness in schools.,generation,none,complex,teacher:qwen3:8b,pool
+Write a 100-word reflection on the role of technology in education.,generation,none,moderate,teacher:qwen3:8b,pool
+Translate 'I need help' into French.,generation,none,simple,teacher:qwen3:8b,pool
+Rewrite this sentence in a more persuasive tone: 'I believe that the proposal is worth considering.',generation,rewrite,moderate,teacher:qwen3:8b,pool
+Rewrite the sentence in a more polite tone: 'I don't think that's the right approach.',generation,rewrite,simple,teacher:qwen3:8b,pool
+Write a summary of the provided text about machine learning.,generation,summarise,moderate,teacher:qwen3:8b,pool
+"Write a shorter version of this: The dog ran quickly across the street, avoiding the car.",generation,summarise,simple,teacher:qwen3:8b,pool
+"Translate this legal document into German, ensuring all terms are correctly defined.",generation,translate,complex,teacher:qwen3:8b,pool
+Translate 'I love you' into Korean.,generation,translate,simple,teacher:qwen3:8b,pool
+Write a story about a group of friends who start a small business.,generation,draft,moderate,teacher:qwen3:8b,pool
+Write a story about a cat who loves to play with balls.,generation,draft,simple,teacher:qwen3:8b,pool
+Write a detailed analysis of the financial performance of the given company over the last five years.,generation,none,complex,teacher:qwen3:8b,pool
+Write a short explanation of how solar panels work.,generation,none,moderate,teacher:qwen3:8b,pool
+Summarize this: 'The dog ran after the ball.',generation,none,simple,teacher:qwen3:8b,pool
+"Rew, rewrite this paragraph in a more humorous tone: 'I was told to come to the meeting, but I didn’t know what to expect.'",generation,rewrite,moderate,teacher:qwen3:8b,pool
+Change the wording of this sentence to make it more direct: 'I believe that we can do this.',generation,rewrite,simple,teacher:qwen3:8b,pool
+Write a concise version of the text about space exploration.,generation,summarise,moderate,teacher:qwen3:8b,pool
+Write a summary of: The student completed the assignment on time and received a good grade.,generation,summarise,simple,teacher:qwen3:8b,pool
+Write a brief explanation of the following complex theory: [Theories of relativity],generation,translate,complex,teacher:qwen3:8b,pool
+Translate 'Goodnight' to Russian.,generation,translate,simple,teacher:qwen3:8b,pool
+Write a formal email to a supplier requesting a quote for office supplies.,generation,draft,moderate,teacher:qwen3:8b,pool
+Write a short note to a colleague about a meeting time change.,generation,draft,simple,teacher:qwen3:8b,pool
+Write a step-by-step guide on setting up a home server for personal use.,generation,none,complex,teacher:qwen3:8b,pool
+Write a 3-paragraph response to the question: 'What are the benefits of reading?',generation,none,moderate,teacher:qwen3:8b,pool
+Summarize this: 'The bird flew across the sky.',generation,none,simple,teacher:qwen3:8b,pool
+Rewrite the text in a more casual tone: 'Please do not hesitate to reach out if you have any questions.',generation,rewrite,simple,teacher:qwen3:8b,pool
+Summarise this article about climate change in 3 sentences.,generation,summarise,moderate,teacher:qwen3:8b,pool
+Summarise this paragraph: The quick brown fox jumps over the lazy dog. This is an example sentence with all the letters of the alphabet.,generation,summarise,simple,teacher:qwen3:8b,pool
+"Translate 'Hello, how are you?' to Spanish.",generation,translate,simple,teacher:qwen3:8b,pool
+Write a formal letter requesting a leave of absence.,generation,draft,moderate,teacher:qwen3:8b,pool
+Write a short note to a friend about a nice day.,generation,draft,simple,teacher:qwen3:8b,pool
+Write a detailed proposal for a new urban development project including zoning and infrastructure.,generation,none,complex,teacher:qwen3:8b,pool
+Write a description of a typical day in the life of a software developer.,generation,none,moderate,teacher:qwen3:8b,pool
+Rewrite the sentence: 'She arrived late to the meeting.',generation,none,simple,teacher:qwen3:8b,pool
+Rewrite the text using simpler words: 'The company is experiencing a period of rapid growth.',generation,rewrite,simple,teacher:qwen3:8b,pool
+"Sum, summarise the text about smart cities in one paragraph.",generation,summarise,moderate,teacher:qwen3:8b,pool
+Summarise this: The sun is shining brightly and the sky is clear today.,generation,summarise,simple,teacher:qwen3:8b,pool
+Translate 'See you later' into German.,generation,translate,simple,teacher:qwen3:8b,pool
+Write a story about a detective solving a mystery in a small town.,generation,draft,moderate,teacher:qwen3:8b,pool
+Write a short email asking for an extension on a project.,generation,draft,simple,teacher:qwen3:8b,pool
+Write a comprehensive report on the effects of social media on teenage mental health.,generation,none,complex,teacher:qwen3:8b,pool
+Rewrite this text in a more persuasive tone: 'Maybe you should consider trying this new service.',generation,none,moderate,teacher:qwen3:8b,pool
+Write a short description of a sunny day.,generation,none,simple,teacher:qwen3:8b,pool
+Rewrite the text in a more concise way: 'We need to make sure that all the information is accurate and up to date.',generation,rewrite,simple,teacher:qwen3:8b,pool
+Summarise the text about quantum computing in two sentences.,generation,summarise,moderate,teacher:qwen3:8b,pool
+"Summarise the text: The library has a vast collection of books, including fiction, non-fiction, and reference materials.",generation,summarise,simple,teacher:qwen3:8b,pool
+Translate 'Happy birthday' to Japanese.,generation,translate,simple,teacher:qwen3:8b,pool
+Write a short story about a robot who learns to feel emotions.,generation,draft,moderate,teacher:qwen3:8b,pool
+Write a short description of a mountain at sunrise.,generation,draft,simple,teacher:qwen3:8b,pool
+Write a detailed explanation of the concept of dark matter in astrophysics.,generation,none,complex,teacher:qwen3:8b,pool
+Write a short story about a person who discovers a hidden room in their house.,generation,none,moderate,teacher:qwen3:8b,pool
+Write a short note to your family.,generation,none,simple,teacher:qwen3:8b,pool
+"Rewrite this sentence in a more formal tone: 'Hey, let me know when you need help.'",generation,rewrite,simple,teacher:qwen3:8b,pool
+Summarise the main points of the given text about AI ethics.,generation,summarise,moderate,teacher:qwen3:8b,pool
+Summarise the following: The garden is full of colorful flowers and green leaves.,generation,summarise,simple,teacher:qwen3:8b,pool
+"How does the stock market work, and what factors influence stock prices?",qa,business,complex,teacher:qwen3:8b,pool
+What are the key factors that influence a company's stock price?,qa,business,moderate,teacher:qwen3:8b,pool
+What is the main function of a stock analyst?,qa,business,simple,teacher:qwen3:8b,pool
+What are the main causes of the greenhouse effect and how can it be mitigated?,qa,none,complex,teacher:qwen3:8b,pool
+What is the capital of Canada and what is its population?,qa,none,moderate,teacher:qwen3:8b,pool
+What is the freezing point of water in Fahrenheit?,qa,none,simple,teacher:qwen3:8b,pool
+What are the best practices for maintaining a secure and efficient cloud storage setup?,qa,product,complex,teacher:qwen3:8b,pool
+What are the steps to set up a recurring payment for my account?,qa,product,moderate,teacher:qwen3:8b,pool
+What are the settings for Wi-Fi?,qa,product,simple,teacher:qwen3:8b,pool
+How do astronomers detect exoplanets and what are the most common techniques used today?,qa,sci-tech,complex,teacher:qwen3:8b,pool
+What is the difference between HTTP and HTTPS protocols?,qa,sci-tech,moderate,teacher:qwen3:8b,pool
+What is the main function of the skeletal system?,qa,sci-tech,simple,teacher:qwen3:8b,pool
+Who is the oldest person to win an Olympic gold medal?,qa,sports,moderate,teacher:qwen3:8b,pool
+What is the length of the 400-meter race?,qa,sports,simple,teacher:qwen3:8b,pool
+What were the key outcomes of the Paris Agreement and how have major countries implemented its goals?,qa,world,complex,teacher:qwen3:8b,pool
+What is the current status of the Israel-Palestine conflict?,qa,world,moderate,teacher:qwen3:8b,pool
+Which country is the largest in South America?,qa,world,simple,teacher:qwen3:8b,pool
+"What are the main economic consequences of a recession, and how do governments typically respond?",qa,business,complex,teacher:qwen3:8b,pool
+What are the key factors that affect a company's credit rating?,qa,business,moderate,teacher:qwen3:8b,pool
+What is the stock ticker for Microsoft?,qa,business,simple,teacher:qwen3:8b,pool
+Can you explain the concept of quantum mechanics and its implications for modern physics?,qa,none,complex,teacher:qwen3:8b,pool
+What is the significance of the Magna Carta in history?,qa,none,moderate,teacher:qwen3:8b,pool
+What is the lowest point on Earth?,qa,none,simple,teacher:qwen3:8b,pool
+"What are the steps required to enable SSH access on my server, and what security measures should I implement?",qa,product,complex,teacher:qwen3:8b,pool
+What should I do if the product is freezing or crashing?,qa,product,moderate,teacher:qwen3:8b,pool
+How to connect to the printer?,qa,product,simple,teacher:qwen3:8b,pool
+Explain the concept of quantum entanglement and its potential applications in future technologies.,qa,sci-tech,complex,teacher:qwen3:8b,pool
+How many satellites are currently in orbit around Earth?,qa,sci-tech,moderate,teacher:qwen3:8b,pool
+What is the main function of the respiratory system?,qa,sci-tech,simple,teacher:qwen3:8b,pool
+What is the significance of the 'Triple Crown' in horse racing?,qa,sports,moderate,teacher:qwen3:8b,pool
+What is the name of the British football league?,qa,sports,simple,teacher:qwen3:8b,pool
+Explain the geopolitical significance of the South China Sea and the role of the United States in the region.,qa,world,complex,teacher:qwen3:8b,pool
+Tell me about the recent political changes in Brazil.,qa,world,moderate,teacher:qwen3:8b,pool
+What is the official language of France?,qa,world,simple,teacher:qwen3:8b,pool
+"How does the stock market react to changes in interest rates, and what are the implications for investors?",qa,business,complex,teacher:qwen3:8b,pool
+How does a company calculate its net profit margin?,qa,business,moderate,teacher:qwen3:8b,pool
+What is the main purpose of a business plan?,qa,business,simple,teacher:qwen3:8b,pool
+Describe the main events of World War II and their impact on global politics.,qa,none,complex,teacher:qwen3:8b,pool
+Why is the ozone layer important for life on Earth?,qa,none,moderate,teacher:qwen3:8b,pool
+What is the most populous country in the world?,qa,none,simple,teacher:qwen3:8b,pool
+What is the process to delete my account permanently?,qa,product,moderate,teacher:qwen3:8b,pool
+How to enable Bluetooth?,qa,product,simple,teacher:qwen3:8b,pool
+"Describe how the theory of relativity changed our understanding of space, time, and gravity.",qa,sci-tech,complex,teacher:qwen3:8b,pool
+What are the potential health benefits of consuming dark chocolate?,qa,sci-tech,moderate,teacher:qwen3:8b,pool
+How many bones are in the human body?,qa,sci-tech,simple,teacher:qwen3:8b,pool
+List the top 3 best-selling sports books of all time.,qa,sports,moderate,teacher:qwen3:8b,pool
+What are the four major golf tournaments?,qa,sports,simple,teacher:qwen3:8b,pool
+Explain the historical context and current implications of the US-China trade war.,qa,world,complex,teacher:qwen3:8b,pool
+What is the current political situation in Sudan?,qa,world,moderate,teacher:qwen3:8b,pool
+What is the capital of Australia?,qa,world,simple,teacher:qwen3:8b,pool
+"What are the key drivers of economic growth in emerging markets, and how do they compare to developed economies?",qa,business,complex,teacher:qwen3:8b,pool
+What are the top 3 stock exchanges in the world by volume?,qa,business,moderate,teacher:qwen3:8b,pool
+What is the main benefit of investing in stocks?,qa,business,simple,teacher:qwen3:8b,pool
+Explain the difference between renewable and non-renewable energy sources.,qa,none,moderate,teacher:qwen3:8b,pool
+What is the color of the sky on a clear day?,qa,none,simple,teacher:qwen3:8b,pool
+How to change the default settings for the product?,qa,product,moderate,teacher:qwen3:8b,pool
+How do I reset my password?,qa,product,simple,teacher:qwen3:8b,pool
+Explain the process of natural language processing and its applications in artificial intelligence.,qa,sci-tech,complex,teacher:qwen3:8b,pool
+How does a GPS system determine location?,qa,sci-tech,moderate,teacher:qwen3:8b,pool
+Who was the first person to walk on the moon?,qa,sci-tech,simple,teacher:qwen3:8b,pool
+What are the key rules of American football?,qa,sports,moderate,teacher:qwen3:8b,pool
+Who is the current president of the NBA?,qa,sports,simple,teacher:qwen3:8b,pool
+What are the main causes of the ongoing conflict in Yemen and how have international actors influenced the situation?,qa,world,complex,teacher:qwen3:8b,pool
+How has the UK's Brexit policy affected its trade relations?,qa,world,moderate,teacher:qwen3:8b,pool
+What is the population of Brazil?,qa,world,simple,teacher:qwen3:8b,pool
+Analyze the effects of the recent tax reforms on small and medium-sized enterprises in the US.,qa,business,complex,teacher:qwen3:8b,pool
+What is the difference between a merger and an acquisition?,qa,business,moderate,teacher:qwen3:8b,pool
+What is the main goal of a business?,qa,business,simple,teacher:qwen3:8b,pool
+What is the main cause of deforestation in the Amazon?,qa,none,moderate,teacher:qwen3:8b,pool
+What is the smallest planet in our solar system?,qa,none,simple,teacher:qwen3:8b,pool
+How to troubleshoot the product if it's not responding?,qa,product,moderate,teacher:qwen3:8b,pool
+How to log out of the app?,qa,product,simple,teacher:qwen3:8b,pool
+Explain the concept of neural networks and how they are used in deep learning models.,qa,sci-tech,complex,teacher:qwen3:8b,pool
+What is the difference between a hypothesis and a theory?,qa,sci-tech,moderate,teacher:qwen3:8b,pool
+What is the difference between RAM and ROM?,qa,sci-tech,simple,teacher:qwen3:8b,pool
+What are the main events in a typical tennis tournament?,qa,sports,moderate,teacher:qwen3:8b,pool
+What is the name of the national basketball team of the USA?,qa,sports,simple,teacher:qwen3:8b,pool
+Explain the historical background and current status of the Israeli-Palestinian conflict.,qa,world,complex,teacher:qwen3:8b,pool
+What is the current status of the Israeli-Palestinian peace talks?,qa,world,moderate,teacher:qwen3:8b,pool
+Who is the current president of the United States?,qa,world,simple,teacher:qwen3:8b,pool
+Solve this multi-step equation: 7(2x - 3) = 4(x + 5),reasoning,algebra,complex,teacher:qwen3:8b,pool
+Can you help me solve 2x + 15 = 4x + 5?,reasoning,algebra,moderate,teacher:qwen3:8b,pool
+Can I get help simplifying 8x - 4x + 2?,reasoning,algebra,simple,teacher:qwen3:8b,pool
+"If a store sells 350 books in a week, how many does it sell in a month?",reasoning,arithmetic,moderate,teacher:qwen3:8b,pool
+What is 12 squared?,reasoning,arithmetic,simple,teacher:qwen3:8b,pool
+Explain how the bubble sort algorithm works and provide a Python example.,reasoning,code,complex,teacher:qwen3:8b,pool
+"I'm trying to parse a JSON string, but it's throwing an error. What could be the issue?",reasoning,code,moderate,teacher:qwen3:8b,pool
+"Debug this code: print('Hello, World!' if 2 + 2 == 5 else 'Hello, World!')",reasoning,code,simple,teacher:qwen3:8b,pool
+Calculate the surface area of a sphere if its volume is 36π cubic units.,reasoning,geometry,complex,teacher:qwen3:8b,pool
+Find the measure of each angle in a regular hexagon.,reasoning,geometry,moderate,teacher:qwen3:8b,pool
+What is the formula for the perimeter of a rectangle?,reasoning,geometry,simple,teacher:qwen3:8b,pool
+"If a train leaves Station A at 60 mph and another leaves Station B at 40 mph towards each other, how long until they meet?",reasoning,logic,complex,teacher:qwen3:8b,pool
+"Solve the riddle: I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?",reasoning,logic,moderate,teacher:qwen3:8b,pool
+"What is the next letter in the sequence: T, U, V, W, X, Y, ___?",reasoning,logic,simple,teacher:qwen3:8b,pool
+Create a step-by-step plan to build a small wooden bookshelf from scratch using only basic tools and materials.,reasoning,none,complex,teacher:qwen3:8b,pool
+What is the greatest common divisor of 48 and 60?,reasoning,none,moderate,teacher:qwen3:8b,pool
+Can you figure out how many minutes are in 3 hours and 45 seconds?,reasoning,none,simple,teacher:qwen3:8b,pool
+Design a 7-day travel itinerary for a trip to Vietnam with cultural and natural highlights.,reasoning,planning,complex,teacher:qwen3:8b,pool
+Make a plan to finish a book in 30 days with daily reading goals.,reasoning,planning,moderate,teacher:qwen3:8b,pool
+"What's the probability of drawing a queen from a standard deck, and how does that change if we draw two cards without replacement?",reasoning,probability,complex,teacher:qwen3:8b,pool
+"If the probability of a student passing a test is 0.7, what's the expected number of passes in 20 students?",reasoning,probability,moderate,teacher:qwen3:8b,pool
+"If the chance of rain is 10%, what's the probability it will rain on any given day?",reasoning,probability,simple,teacher:qwen3:8b,pool
+How do I solve 4x + 5 = 2x + 15?,reasoning,algebra,moderate,teacher:qwen3:8b,pool
+How do I simplify 3x + 2x?,reasoning,algebra,simple,teacher:qwen3:8b,pool
+How many hours are there in 2 weeks? Show your calculation.,reasoning,arithmetic,moderate,teacher:qwen3:8b,pool
+Convert 500 meters to kilometers.,reasoning,arithmetic,simple,teacher:qwen3:8b,pool
+How would you implement a merge sort algorithm in Java?,reasoning,code,complex,teacher:qwen3:8b,pool
+Can you help me write a SQL query to join three tables?,reasoning,code,moderate,teacher:qwen3:8b,pool
+Write a function that checks if a number is even or odd.,reasoning,code,simple,teacher:qwen3:8b,pool
+How do you derive the formula for the area of a segment of a circle?,reasoning,geometry,complex,teacher:qwen3:8b,pool
+"Calculate the area of a trapezoid with bases 8 cm and 12 cm, and height 5 cm.",reasoning,geometry,moderate,teacher:qwen3:8b,pool
+Find the perimeter of a rectangle with length 12 and width 8.,reasoning,geometry,simple,teacher:qwen3:8b,pool
+Explain how to solve a Sudoku puzzle using logical deduction.,reasoning,logic,complex,teacher:qwen3:8b,pool
+"A farmer has to cross a river with a wolf, a goat, and some cabbage. He can only take one item at a time. What's the safest way?",reasoning,logic,moderate,teacher:qwen3:8b,pool
+Explain the steps in solving the equation 3x² - 12x + 10 = 0 using the quadratic formula.,reasoning,none,complex,teacher:qwen3:8b,pool
+Design a basic algorithm to sort a list of numbers in ascending order.,reasoning,none,moderate,teacher:qwen3:8b,pool
+"If you have 24 candies and share them equally among 6 friends, how many does each get?",reasoning,none,simple,teacher:qwen3:8b,pool
+Outline a budget plan for a family of four to visit the US for a 3-week trip.,reasoning,planning,complex,teacher:qwen3:8b,pool
+I need a schedule for a week of remote work and personal development.,reasoning,planning,moderate,teacher:qwen3:8b,pool
+"If the probability of rain on any given day is 0.3, what's the probability it rains at least once in a week?",reasoning,probability,complex,teacher:qwen3:8b,pool
+"If the probability of success is 0.3, what's the expected number of successes in 50 trials?",reasoning,probability,moderate,teacher:qwen3:8b,pool
+"If the chance of rain is 40%, what's the probability it won't rain?",reasoning,probability,simple,teacher:qwen3:8b,pool
+Solve for x: 4(x + 3) = 2x + 24,reasoning,algebra,moderate,teacher:qwen3:8b,pool
+Simplify 9x + 3x - 10,reasoning,algebra,simple,teacher:qwen3:8b,pool
+"If you have $200 and spend 1/4 of it, then 1/2 of the remaining, how much is left?",reasoning,arithmetic,moderate,teacher:qwen3:8b,pool
+How much is 100 grams in kilograms?,reasoning,arithmetic,simple,teacher:qwen3:8b,pool
+Write a function that calculates the factorial of a number using recursion and explain why it works.,reasoning,code,complex,teacher:qwen3:8b,pool
+How do I merge two dictionaries in Python without overwriting values?,reasoning,code,moderate,teacher:qwen3:8b,pool
+"Help me fix the syntax error in this code: print('Hello, World' if True else 'Goodbye')",reasoning,code,simple,teacher:qwen3:8b,pool
+How do you calculate the area of a trapezium when you are given only the lengths of its diagonals and the angle between them?,reasoning,geometry,complex,teacher:qwen3:8b,pool
+What is the area of a parallelogram with base 7 cm and height 4 cm?,reasoning,geometry,moderate,teacher:qwen3:8b,pool
+"Calculate the volume of a rectangular prism with length 5, width 2, and height 3.",reasoning,geometry,simple,teacher:qwen3:8b,pool
+Describe the steps to prove that the square root of 2 is irrational.,reasoning,logic,complex,teacher:qwen3:8b,pool
+Solve this analogy: Apple : Fruit :: Rose : ?,reasoning,logic,moderate,teacher:qwen3:8b,pool
+How can you determine the height of a tree using only a measuring tape and a right angle?,reasoning,none,complex,teacher:qwen3:8b,pool
+Create a Python script that calculates the factorial of a number using recursion.,reasoning,none,moderate,teacher:qwen3:8b,pool
+What's the answer to 5 + 5 × 5?,reasoning,none,simple,teacher:qwen3:8b,pool
+Plan a budget for a 2-week trip to New Zealand with 4 people.,reasoning,planning,complex,teacher:qwen3:8b,pool
+Can you help me plan a weekend trip to the mountains with friends?,reasoning,planning,moderate,teacher:qwen3:8b,pool
+"If I have a 20% chance of success on each attempt, what's the probability I succeed on the third try?",reasoning,probability,complex,teacher:qwen3:8b,pool
+"Given a 30% chance of rain, how many days would you expect it to rain in a 7-day forecast?",reasoning,probability,moderate,teacher:qwen3:8b,pool
+Solve for x: 3x + 12 = 5x - 8,reasoning,algebra,moderate,teacher:qwen3:8b,pool
+Solve for x: 10x = 50,reasoning,algebra,simple,teacher:qwen3:8b,pool
+What is 3/4 of 200 minus 15?,reasoning,arithmetic,moderate,teacher:qwen3:8b,pool
+"If I have 10 apples and give 3 away, how many do I have left?",reasoning,arithmetic,simple,teacher:qwen3:8b,pool
+Can you help me understand why my recursive solution for the Fibonacci sequence isn't efficient?,reasoning,code,complex,teacher:qwen3:8b,pool
+I need to write a function that takes a list of numbers and returns the second largest. How do I approach this?,reasoning,code,moderate,teacher:qwen3:8b,pool
+Show the steps to calculate the perimeter of a regular hexagon that is inscribed in a circle of radius 4.,reasoning,geometry,complex,teacher:qwen3:8b,pool
+What is the area of a circle with radius 5 cm? Use π = 3.14.,reasoning,geometry,moderate,teacher:qwen3:8b,pool
+What is the angle between two adjacent sides of a square?,reasoning,geometry,simple,teacher:qwen3:8b,pool
+Explain the difference between propositional and predicate logic with examples.,reasoning,logic,complex,teacher:qwen3:8b,pool
+"Solve this logic puzzle: A, B, C, D, and E are in a line. A is not next to B. C is between D and E. Who is on the far right?",reasoning,logic,moderate,teacher:qwen3:8b,pool
+How would you logically deduce the truth value of a statement if all the premises are known?,reasoning,none,complex,teacher:qwen3:8b,pool
+What is the sum of the first 10 odd numbers?,reasoning,none,moderate,teacher:qwen3:8b,pool
+What is the perimeter of a square with side length 5 cm?,reasoning,none,simple,teacher:qwen3:8b,pool
+Help me develop a plan to start a small online business selling handmade crafts.,reasoning,planning,complex,teacher:qwen3:8b,pool
+I need a schedule for studying for finals that includes time for breaks and sleep.,reasoning,planning,moderate,teacher:qwen3:8b,pool
+"If a die is rolled until a 6 appears, what is the expected number of rolls needed?",reasoning,probability,complex,teacher:qwen3:8b,pool
+What is the expected value of rolling a single six-sided die?,reasoning,probability,moderate,teacher:qwen3:8b,pool
+How to solve 6x + 1 = 4x - 7?,reasoning,algebra,moderate,teacher:qwen3:8b,pool

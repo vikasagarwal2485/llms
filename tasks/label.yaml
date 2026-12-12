@@ -1,0 +1,14 @@
+# Routing head 'label' (openspec change add-routing-signals, design D1/D8).
+# Data: python examples/prepare_routing.py (writes datasets/routing/label/). Labels are routing taxonomy ids.
+task: label
+description: >-
+  What a request is about: a subject label from the routing taxonomy (world, sports, arithmetic, translate, ...), none, or spam.
+train: datasets/routing/label/train.csv
+val: datasets/routing/label/val.csv
+test: datasets/routing/label/test.csv
+text_column: text
+label_column: label
+model_size: 124M
+epochs: 4
+max_length: 128
+trainable: {last_blocks: 1}   # joins the shared trunk with spam and ag_news

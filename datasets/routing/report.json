@@ -1,0 +1,146 @@
+{
+  "taxonomy_version": 2,
+  "taxonomy_hash": "sha256:a85c90c2146547e32c59b19d891ba1ea17ff85b46c3c914e7f29b3ca01fc0684",
+  "rows": {
+    "pool": 8609,
+    "gold": 340,
+    "gold_invalid": 0
+  },
+  "sources": {
+    "ag_news": 4400,
+    "sms_ham": 295,
+    "sms_spam": 533,
+    "teacher:qwen3:8b": 3381
+  },
+  "excluded": {
+    "casual_duplicates_gold": 4,
+    "duplicate": 247,
+    "duplicates_gold": 17,
+    "teacher_disagrees": 541,
+    "teacher_spam": 9
+  },
+  "coverage": {
+    "intent": {
+      "train": {
+        "chat": 157,
+        "qa": 360,
+        "support": 360,
+        "reasoning": 360,
+        "generation": 360,
+        "classification": 256
+      },
+      "val": {
+        "chat": 18,
+        "qa": 40,
+        "support": 40,
+        "reasoning": 40,
+        "generation": 40,
+        "classification": 28
+      },
+      "test": {
+        "chat": 55,
+        "qa": 63,
+        "support": 52,
+        "reasoning": 67,
+        "generation": 59,
+        "classification": 44
+      }
+    },
+    "label": {
+      "train": {
+        "world": 360,
+        "sports": 360,
+        "business": 360,
+        "sci-tech": 360,
+        "product": 360,
+        "arithmetic": 249,
+        "algebra": 112,
+        "geometry": 131,
+        "probability": 126,
+        "logic": 174,
+        "code": 72,
+        "planning": 143,
+        "summarise": 197,
+        "draft": 129,
+        "rewrite": 205,
+        "translate": 168,
+        "none": 360,
+        "spam": 360
+      },
+      "val": {
+        "world": 40,
+        "sports": 40,
+        "business": 40,
+        "sci-tech": 40,
+        "product": 40,
+        "arithmetic": 28,
+        "algebra": 12,
+        "geometry": 15,
+        "probability": 14,
+        "logic": 19,
+        "code": 8,
+        "planning": 16,
+        "summarise": 22,
+        "draft": 14,
+        "rewrite": 23,
+        "translate": 19,
+        "none": 40,
+        "spam": 40
+      },
+      "test": {
+        "world": 14,
+        "sports": 13,
+        "business": 14,
+        "sci-tech": 14,
+        "product": 49,
+        "arithmetic": 12,
+        "algebra": 9,
+        "geometry": 8,
+        "probability": 8,
+        "logic": 8,
+        "code": 11,
+        "planning": 9,
+        "summarise": 12,
+        "draft": 18,
+        "rewrite": 11,
+        "translate": 12,
+        "none": 108,
+        "spam": 10
+      }
+    },
+    "difficulty": {
+      "train": {
+        "simple": 360,
+        "moderate": 360,
+        "complex": 360
+      },
+      "val": {
+        "simple": 40,
+        "moderate": 40,
+        "complex": 40
+      },
+      "test": {
+        "simple": 161,
+        "moderate": 117,
+        "complex": 62
+      }
+    }
+  },
+  "min_train": 50,
+  "casual": true,
+  "written": {
+    "intent": {
+      "train": 3704,
+      "val": 412
+    },
+    "label": {
+      "train": 8448,
+      "val": 940
+    },
+    "difficulty": {
+      "train": 2160,
+      "val": 240
+    }
+  },
+  "under_covered": []
+}

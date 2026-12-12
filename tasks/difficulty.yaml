@@ -1,0 +1,14 @@
+# Routing head 'difficulty' (openspec change add-routing-signals, design D1/D8).
+# Data: python examples/prepare_routing.py (writes datasets/routing/difficulty/). Labels are routing taxonomy ids.
+task: difficulty
+description: >-
+  How hard a request is to answer well: simple, moderate or complex (routing taxonomy v2).
+train: datasets/routing/difficulty/train.csv
+val: datasets/routing/difficulty/val.csv
+test: datasets/routing/difficulty/test.csv
+text_column: text
+label_column: label
+model_size: 124M
+epochs: 4
+max_length: 128
+trainable: {last_blocks: 2}   # D8 lever after the first evaluation; shares blocks 0..9 with the other heads

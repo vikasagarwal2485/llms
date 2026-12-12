@@ -1,0 +1,14 @@
+# Routing head 'intent' (openspec change add-routing-signals, design D1/D8).
+# Data: python examples/prepare_routing.py (writes datasets/routing/intent/). Labels are routing taxonomy ids.
+task: intent
+description: >-
+  What a request is asking: chat, qa, support, reasoning, generation or classification (routing taxonomy v2).
+train: datasets/routing/intent/train.csv
+val: datasets/routing/intent/val.csv
+test: datasets/routing/intent/test.csv
+text_column: text
+label_column: label
+model_size: 124M
+epochs: 4
+max_length: 128
+trainable: {last_blocks: 1}   # joins the shared trunk with spam and ag_news
