@@ -72,6 +72,25 @@ def import_spam(folder, *, ham_rows=300, seed=123):
     return rows + random.Random(f"{seed}:ham").sample(ham, min(ham_rows, len(ham)))
 
 
+def import_platform_rows(path):
+    """Training rows the eval platform exported from live router traffic (its classifier improvement loop): columns
+    `text,intent,label,difficulty,source`, any of the three labels may be empty. `source` keeps the platform's origin
+    (`platform:agreed`, `platform:reviewed`, `platform:audit`); a bare origin is prefixed. They are validated, and
+    dropped when they duplicate gold, like every other row. The platform's own gold set is never imported here - it
+    stays the platform's release test set."""
+    path = Path(path)
+    df = pd.read_csv(path, dtype=str, keep_default_na=False)
+    missing = [c for c in ("text", "intent", "label", "difficulty", "source") if c not in df.columns]
+    if missing:
+        raise BuildError(f"{path} lacks column(s): {', '.join(missing)}")
+    out = []
+    for r in df.to_dict("records"):
+        source = r["source"].strip() or "platform"
+        out.append(row(r["text"], r["intent"], r["label"], r["difficulty"],
+                       source=source if source.startswith("platform") else f"platform:{source}"))
+    return out
+
+
 def read_gold(path):
     path = Path(path)
     if not path.is_file():
@@ -137,13 +156,15 @@ def head_splits(pool, gold, head, *, seed=123, val_fraction=0.1, max_per_value=4
     by_value = defaultdict(list)
     for r in pool:
         if r[head]:
-            by_value[r[head]].append(r["text"])
+            by_value[r[head]].append((r["text"], r["source"].startswith("platform")))
     rng = random.Random(f"{seed}:{head}")
     train, val = [], []
     for value in sorted(by_value):
-        texts = list(by_value[value])
-        rng.shuffle(texts)
-        texts = texts[:max_per_value]
+        entries = list(by_value[value])
+        rng.shuffle(entries)
+        # rows from real traffic are kept first when a value is capped: they are scarce and closest to what users send
+        entries.sort(key=lambda e: not e[1])
+        texts = [t for t, _ in entries[:max_per_value]]
         n_val = int(round(len(texts) * val_fraction)) if len(texts) > 1 else 0
         val += [(t, value) for t in texts[:n_val]]
         train += [(t, value) for t in texts[n_val:]]

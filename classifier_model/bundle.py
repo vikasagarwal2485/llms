@@ -72,5 +72,21 @@ def load_bundle(path, device="cpu"):
     return meta, model.to(device).eval()
 
 
+def bundle_version(path):
+    """`sha256:<hex>` over the bundle's weights, metadata and config - what makes it answer as it does. Two bundles
+    with the same version classify identically; retraining changes it. Metrics are left out: they describe the
+    bundle, they do not change it."""
+    import hashlib
+
+    digest = hashlib.sha256()
+    for name in (WEIGHTS_FILE, META_FILE, CONFIG_FILE):
+        file = Path(path) / name
+        digest.update(name.encode())
+        with file.open("rb") as f:
+            for chunk in iter(lambda: f.read(1 << 20), b""):
+                digest.update(chunk)
+    return f"sha256:{digest.hexdigest()}"
+
+
 def load_metrics(path):
     return json.loads((Path(path) / METRICS_FILE).read_text())

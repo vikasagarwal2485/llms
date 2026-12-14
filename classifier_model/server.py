@@ -82,7 +82,7 @@ def create_app(artifacts_dir="artifacts", device="auto", *, taxonomy_path=DEFAUL
     @app.get("/tasks")
     def tasks():
         return {"tasks": [
-            {"task": t.name, "description": t.description, "labels": t.label_names}
+            {"task": t.name, "description": t.description, "labels": t.label_names, "version": t.version}
             for t in classifier.tasks.values()
         ]}
 

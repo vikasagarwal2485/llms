@@ -37,8 +37,24 @@ def test_health(client):
 
 def test_tasks_with_descriptions(client):
     tasks = {t["task"]: t for t in client.get("/tasks").json()["tasks"]}
-    assert tasks["spam"] == {"task": "spam", "description": "Detects SMS spam", "labels": ["ham", "spam"]}
+    spam = dict(tasks["spam"])
+    assert spam.pop("version").startswith("sha256:")
+    assert spam == {"task": "spam", "description": "Detects SMS spam", "labels": ["ham", "spam"]}
     assert tasks["topic"]["description"] is None and tasks["topic"]["labels"] == ["a", "b", "c"]
+
+
+def test_each_task_reports_a_version_that_changes_only_when_its_bundle_does(artifacts, tiny_config):
+    """A caller (the eval platform) records which bundle answered; reloading the same files keeps the version."""
+    def versions():
+        return {t["task"]: t["version"] for t in TestClient(create_app(artifacts, "cpu")).get("/tasks").json()["tasks"]}
+
+    first = versions()
+    assert first == versions() and first["spam"] != first["topic"]
+    torch.manual_seed(1)
+    save_bundle(artifacts, "topic", create_classifier(tiny_config, 3), _labels(["a", "b", "c"]), tiny_config, 32,
+                50256, {"trainable": {"last_blocks": 1}}, {})
+    after = versions()
+    assert after["spam"] == first["spam"] and after["topic"] != first["topic"]
 
 
 def test_corrupt_bundle_is_skipped(artifacts, caplog):

@@ -117,7 +117,7 @@ Callers don't pick a task. `POST /classify` runs **every** loaded task on the te
 
 ```bash
 curl localhost:8000/health
-curl localhost:8000/tasks      # [{"task", "description", "labels"}, ...]
+curl localhost:8000/tasks      # [{"task", "description", "labels", "version"}, ...]; version = sha256 of the bundle
 
 curl -X POST localhost:8000/classify -H 'content-type: application/json' \
   -d '{"text": "URGENT! You won a £2000 bonus, call now"}'
@@ -175,6 +175,7 @@ The build does the following:
 - **Imports** AG News topics, SMS spam (`spam`) and a sample of SMS ham (`none`, `--ham-rows 300`), for the label head only. Each value is capped at `--max-per-value 400` training rows.
 - **Generates** requests with a teacher chat model for every allowed (intent, label, level) cell (`--per-cell 40`).
 - **Cross-checks** each request: the same model, or `--checker`, classifies it without seeing the cell. A row is kept when the intents agree, and it takes the checker's label and level, because generators often drift from the cell they were asked for. `--extra-batches LABEL=N` generates more batches for a label that stays short.
+- **Imports platform rows** with `--platform-rows <csv>` (repeatable): training rows the eval platform's classifier improvement loop exported from live router traffic (`source` `platform:agreed`, `platform:reviewed` or `platform:audit`). They are validated and de-duplicated against gold like any row, and kept first when a value is capped, because real traffic is scarce. The platform's own gold set is never imported.
 - **Adds the casual form** of every train and val request: lower case, no closing `?.!`, apostrophes sometimes dropped. The teacher writes tidy sentences, and without these forms the heads key on capitals and question marks: "what is the capital of spain" was classed as generation. A casual form that equals a gold row is left out. `--no-casual` turns this off.
 - **Writes** `datasets/routing/{intent,label,difficulty}/{train,val,test}.csv` and a coverage report in `datasets/routing/report.md`.
 

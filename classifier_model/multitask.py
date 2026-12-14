@@ -17,7 +17,7 @@ import torch
 import yaml
 
 from classifier_model.common_classifier import pool_logits
-from classifier_model.bundle import CONFIG_FILE, META_FILE, load_bundle
+from classifier_model.bundle import CONFIG_FILE, META_FILE, bundle_version, load_bundle
 from classifier_model.config import parse_trainable
 from classifier_model.data import PAD_TOKEN_ID, collate, encode_text
 from classifier_model.model import select_device
@@ -70,6 +70,7 @@ class TaskInfo:
     description: str | None
     label_names: list
     max_length: int
+    version: str | None = None  # bundle_version: changes whenever the bundle is retrained
 
 
 @dataclass
@@ -140,6 +141,7 @@ class MultiTaskClassifier:
                 description=meta.get("description"),
                 label_names=[label["name"] for label in meta["labels"]],
                 max_length=meta["max_length"],
+                version=bundle_version(bundle_dir),
             )
             shared = group_depth.get(key) if depth >= 1 else None
             group = groups_by_key.get(key)

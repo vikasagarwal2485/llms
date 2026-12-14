@@ -18,7 +18,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from classifier_model.llm_backend import LLMConfig  # noqa: E402
 from classifier_model.routing_data import (  # noqa: E402
-    BuildError, CellCache, build, cells, gold_candidates, generate_rows, llm_classify_fn, llm_generate_fn,
+    BuildError, CellCache, build, cells, gold_candidates, generate_rows, import_platform_rows, llm_classify_fn,
+    llm_generate_fn,
     write_combined,
 )
 from classifier_model.taxonomy import DEFAULT_PATH, load_taxonomy  # noqa: E402
@@ -46,6 +47,8 @@ def main(argv=None):
     p.add_argument("--regenerate", action="store_true", help="Ignore the cache and call the models again")
     p.add_argument("--gold-candidates", type=int, default=0, metavar="N",
                    help="Also write <out>/gold_candidates.csv with up to N teacher drafts per intent, for review")
+    p.add_argument("--platform-rows", action="append", default=[], metavar="CSV",
+                   help="Training rows exported by the eval platform's classifier improvement loop (repeatable)")
     p.add_argument("--no-casual", action="store_true",
                    help="Do not add the casual form (lower case, no closing punctuation) of each train/val request")
     args = p.parse_args(argv)
@@ -78,6 +81,14 @@ def main(argv=None):
               f"level differs: {relabelled['difficulty']}); dropped {dict(excluded)}")
     elif cache.data:
         print("No --teacher: generated rows are only rebuilt with --teacher (the cache makes that free).")
+    for path in args.platform_rows:
+        try:
+            platform = import_platform_rows(path)
+        except (BuildError, OSError) as e:
+            print(f"error: {e}", file=sys.stderr)
+            return 1
+        print(f"Platform rows from {path}: {len(platform)}")
+        generated = [*generated, *platform]
     if args.gold_candidates:
         drafts = gold_candidates(generated, args.gold_candidates, seed=args.seed)
         out.mkdir(parents=True, exist_ok=True)

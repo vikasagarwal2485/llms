@@ -283,3 +283,32 @@ def test_under_covered_value(tmp_path):
     with pytest.raises(BuildError, match=r"intent=classification \(\d+\)"):
         build(TAX, out_dir=tmp_path / "o", gold_path=gold, generated=generated, min_train=20)
     assert "Under-covered" in (tmp_path / "o" / "report.md").read_text()  # the report is still written
+
+
+# ------------------------------------------------------------------ rows from the eval platform
+def test_platform_rows_join_the_pool_and_are_kept_first_when_a_value_is_capped(tmp_path):
+    from classifier_model.routing_data import import_platform_rows
+
+    path = _write(tmp_path / "platform.csv", ["text", "intent", "label", "difficulty", "source"], [
+        ("my promo code isnt working", "support", "product", "simple", "platform:reviewed"),
+        ("who won the world cup", "qa", "sports", "", "agreed"),          # a bare origin is prefixed
+        ("What is 17 * 23?", "reasoning", "arithmetic", "simple", "platform:agreed"),  # duplicates gold
+    ])
+    rows = import_platform_rows(path)
+    assert [r["source"] for r in rows] == ["platform:reviewed", "platform:agreed", "platform:agreed"]
+    gold = _gold(tmp_path / "gold.csv", GOLD)
+    teacher = [row(f"support req {i}", "support", "product", "simple", source="teacher:t") for i in range(10)]
+    report = build(TAX, out_dir=tmp_path / "o", gold_path=gold, generated=_generated(1) + teacher + rows,
+                   min_train=1, max_per_value=3, casual=False)
+    assert report["excluded"]["duplicates_gold"] == 1
+    texts = {t for split in ("train", "val") for t, _ in _pairs(tmp_path / "o" / "intent" / f"{split}.csv")}
+    assert "my promo code isnt working" in texts  # kept although `support` was capped at 3 of 11 rows
+    assert report["sources"]["platform:reviewed"] == 1
+
+
+def test_platform_rows_need_the_build_columns(tmp_path):
+    from classifier_model.routing_data import import_platform_rows
+
+    path = _write(tmp_path / "p.csv", ["text", "intent"], [("hi", "chat")])
+    with pytest.raises(BuildError, match="lacks column"):
+        import_platform_rows(path)
